@@ -115,8 +115,8 @@ html{overflow-x:clip}
 
 /* Clienti per settore: solo settori, senza nomi */
 .cl-sectors-list{list-style:none;width:93.8%;max-width:1800px;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(30px,5vw,100px);border-top:1px solid #111d2d}
-.cl-sec{display:grid;grid-template-columns:clamp(34px,3vw,56px) 1fr;column-gap:12px;padding:clamp(18px,1.8vw,30px) 0;border-bottom:1px solid #d6d9de}
+.cl-sec{display:block;padding:clamp(18px,1.8vw,30px) 0;border-bottom:1px solid #d6d9de}
 .cl-sec-n{grid-row:1/3;font-family:Averta,Arial,sans-serif;font-weight:900;font-size:.72rem;letter-spacing:.1em;color:#ed2d46;padding-top:.45em}
-.cl-sec h3{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;font-size:clamp(1rem,1.45vw,1.45rem);letter-spacing:.12em;text-transform:uppercase;color:#111d2d;line-height:1.25}
+.cl-sec h3{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:clamp(.88rem,1.2vw,1.2rem);letter-spacing:.11em;text-transform:uppercase;color:#111d2d;line-height:1.25}
 .cl-sec p{margin:.55em 0 0;font-size:.82rem;line-height:1.4;color:#6b7280}
 @media(max-width:760px){.cl-sectors-list{grid-template-columns:1fr}}

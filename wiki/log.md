@@ -796,3 +796,4 @@ Ordine cronologico, più recente in fondo.
 - 15/12/2026: pagina Clienti per settori (solo nomi dei 13 settori, tipografia light); sezione Esperienza: donna frontale che gira testa e sguardo verso i numeri quando compaiono (team-frontale.webp / team-sguardo.webp).
 - 15/12/2026: donna accanto ai numeri: transizione resa fluida (un solo livello con blend/maschera, dissolvenza solo su opacity/transform su livelli GPU, immagini decodificate prima di partire).
 - 15/12/2026: ripristinata la versione originale senza animazione della donna (index/styles/script tornati allo stato precedente); riallineati anche "+" del tassello web e web-tab.js senza giro del globo.
+- 15/12/2026: pagina Clienti: tolti i numeri accanto ai settori; titoli settori in Helvetica Neue 400 e leggermente più piccoli.
