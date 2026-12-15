@@ -514,3 +514,11 @@ body.intro-active{overflow:hidden}
 @media(max-width:700px){.hero{min-height:0}.hero-content{padding-bottom:26px}}
 @media(max-width:700px){.hero-content{padding-bottom:62px}.wg-row{margin-top:calc(var(--D)*-.3)}}
 body{overflow-x:clip}
+
+/* Donna accanto ai numeri: frontale, poi gira testa e sguardo verso i numeri quando compaiono */
+.about-person.ap-front,.about-person.ap-side{object-fit:contain;transition:opacity 1s ease .15s,transform 1.1s cubic-bezier(.2,.8,.2,1) .15s}
+.about-person.ap-side{opacity:0;transform:translateX(-6px)}
+.about-visual.is-looking .ap-side{opacity:1;transform:none}
+.about-visual.is-looking .ap-front{opacity:0;transform:translateX(6px)}
+@media(prefers-reduced-motion:reduce){.about-person.ap-front,.about-person.ap-side{transition:none}}
+@media(min-width:1101px){.about-person.ap-front,.about-person.ap-side{margin-left:46px}.about-copy>p:not(.eyebrow){max-width:520px}}

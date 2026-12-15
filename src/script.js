@@ -216,3 +216,15 @@ close.addEventListener('click',()=>dialog.close());dialog.addEventListener('clic
     if (!panel.contains(event.target) && !toggle.contains(event.target)) closeMenu(false);
   });
 })();
+
+// Donna: quando i numeri compaiono, gira testa e sguardo verso di loro.
+(() => {
+  const visual = document.querySelector('.about-visual'), stats = document.querySelector('.about-visual .stats');
+  if (!visual || !stats || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(en => {
+    if (!en[0].isIntersecting) return;
+    io.disconnect();
+    setTimeout(() => visual.classList.add('is-looking'), 650);
+  }, { threshold: .35 });
+  io.observe(stats);
+})();
