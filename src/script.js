@@ -217,14 +217,16 @@ close.addEventListener('click',()=>dialog.close());dialog.addEventListener('clic
   });
 })();
 
-// Donna: quando i numeri compaiono, gira testa e sguardo verso di loro.
+// Donna: quando i numeri compaiono, gira testa e sguardo verso di loro (immagini decodificate prima, per un movimento fluido).
 (() => {
   const visual = document.querySelector('.about-visual'), stats = document.querySelector('.about-visual .stats');
   if (!visual || !stats || !('IntersectionObserver' in window)) return;
+  const imgs = [...visual.querySelectorAll('.ap-wrap img')];
+  const ready = Promise.all(imgs.map(i => (i.decode ? i.decode() : Promise.resolve()).catch(() => {})));
   const io = new IntersectionObserver(en => {
     if (!en[0].isIntersecting) return;
     io.disconnect();
-    setTimeout(() => visual.classList.add('is-looking'), 650);
+    ready.then(() => setTimeout(() => requestAnimationFrame(() => visual.classList.add('is-looking')), 650));
   }, { threshold: .35 });
   io.observe(stats);
 })();
