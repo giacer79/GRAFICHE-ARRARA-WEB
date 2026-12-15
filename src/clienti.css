@@ -120,3 +120,25 @@ html{overflow-x:clip}
 .cl-sec h3{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;font-size:clamp(1rem,1.45vw,1.45rem);letter-spacing:.12em;text-transform:uppercase;color:#111d2d;line-height:1.25}
 .cl-sec p{margin:.55em 0 0;font-size:.82rem;line-height:1.4;color:#6b7280}
 @media(max-width:760px){.cl-sectors-list{grid-template-columns:1fr}}
+
+/* Torta 3D dei lavori per settore */
+.cl-pie{width:93.8%;max-width:1500px;margin:0 auto;position:relative}
+.cl-pie-svg{display:block;width:100%;height:auto;overflow:visible}
+.cl-sl{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s;cursor:default}
+.cl-sl.is-hl{transform:translateY(-11px)}
+.cl-pie.has-hl .cl-sl:not(.is-hl){opacity:.55}
+.cl-pie-gloss{opacity:0;transition:opacity 1s ease}
+.cl-pie.is-done .cl-pie-gloss{opacity:1}
+.cl-lb{opacity:0;transition:opacity .7s ease var(--d,.9s)}
+.cl-pie.is-done .cl-lb{opacity:1}
+.cl-lb-n{font:300 16px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.1em;fill:#111d2d}
+.cl-lb-p{font:900 15px Averta,Arial,sans-serif;fill:#ed2d46}
+.cl-lb.is-hl .cl-lb-n{fill:#ed2d46}
+.cl-pie.has-hl .cl-lb:not(.is-hl){opacity:.35;transition-delay:0s}
+.cl-pie-legend{display:none;list-style:none;margin:18px 0 0;padding:0;gap:0}
+.cl-pie-legend li{display:grid;grid-template-columns:14px 1fr auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid #d6d9de;font:300 .95rem "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#111d2d}
+.cl-pie-legend i{width:12px;height:12px;border-radius:50%}
+.cl-pie-legend b{font-family:Averta,Arial,sans-serif;color:#ed2d46;letter-spacing:0}
+.cl-pie-note{width:93.8%;max-width:1500px;margin:6px auto 0;font-size:.78rem;line-height:1.5;color:#6b7280}
+@media(max-width:820px){.cl-pie-svg .cl-pie-leaders{display:none}.cl-pie-legend{display:block}.cl-pie-svg{max-height:340px}}
+@media(prefers-reduced-motion:reduce){.cl-sl,.cl-lb,.cl-pie-gloss{transition:none}}
