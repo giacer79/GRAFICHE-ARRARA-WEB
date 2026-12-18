@@ -1,0 +1,40 @@
+/* Tema chiaro / scuro. Senza scelta dell'utente ogni pagina resta com'è (data-theme assente).
+   Le pagine nate scure (home, contatti) hanno body.ga-native-dark; le altre nascono con sfondo chiaro. */
+
+/* ---- Interruttore ---- */
+.ga-theme{flex:none;width:38px;height:38px;margin-left:clamp(10px,1.6vw,26px);border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(17,29,45,.55);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:transform .2s,border-color .2s}
+.ga-theme:hover{transform:scale(1.08);border-color:#00efff}
+.ga-theme:focus-visible{outline:2px solid #00efff;outline-offset:3px}
+.ga-theme svg{width:19px;height:19px;display:block}
+.ga-theme .i-sun{display:none}
+.ga-theme[data-mode="dark"] .i-sun{display:block}
+.ga-theme[data-mode="dark"] .i-moon{display:none}
+@media(max-width:700px){.ga-theme{order:2;margin:0 10px 0 auto}.header-inner .menu-toggle{order:3}.header-inner .brand{order:1}}
+body.intro-active .ga-theme{display:none}
+
+/* ---- Scuro sulle pagine con fondo chiaro ---- */
+html[data-theme="dark"] body:not(.ga-native-dark){background:#111d2d;color:#fff}
+html[data-theme="dark"] body:not(.ga-native-dark) :is(.am-list,.az-photo,.az-story,.az-values,.az-split,.cl-content,.design-content){filter:invert(1) hue-rotate(180deg)}
+html[data-theme="dark"] body:not(.ga-native-dark) :is(.am-list,.az-photo,.az-story,.az-values,.az-split,.cl-content,.design-content) :is(img,video,canvas,picture){filter:invert(1) hue-rotate(180deg)}
+
+/* ---- Chiaro sulle pagine nate scure ---- */
+html[data-theme="light"] body.ga-native-dark{background:#eeeced}
+/* home: testi che stanno direttamente sul fondo chiaro */
+html[data-theme="light"] .portfolio :is(h2,.eyebrow,.section-head p){color:#111d2d}
+html[data-theme="light"] .portfolio .section-head p{color:#515761}
+/* il blocco Processo ha l'onda rossa sotto il testo: resta scuro */
+html[data-theme="light"] .process{background:#111d2d}
+html[data-theme="light"] .project-caption{color:#515761}
+/* contatti: modulo e mappa sul fondo chiaro */
+html[data-theme="light"] .ct-form{color:#111d2d}
+html[data-theme="light"] .ct-form label.ct-check{color:#515761}
+html[data-theme="light"] .ct-form small{color:#6b7480}
+html[data-theme="light"] .ct-map-head{color:#111d2d}
+html[data-theme="light"] .ct-map-addr{color:#515761}
+
+/* Clienti e Progettazione: sfondo proprio -> stesso blu delle altre pagine; le card grigie restano scure */
+html[data-theme="dark"] body:not(.ga-native-dark) :is(.cl-content,.design-content){background:transparent}
+html[data-theme="dark"] body:not(.ga-native-dark) .design-card{filter:invert(1) hue-rotate(180deg)}
+html[data-theme="dark"] body:not(.ga-native-dark) .design-card:is(:hover,:focus-visible){filter:invert(1) hue-rotate(180deg) drop-shadow(0 0 12px rgba(239,43,75,.28))}
+/* contatti chiaro: link mappa leggibile */
+html[data-theme="light"] .ct-map-addr a{color:#0a6f78}

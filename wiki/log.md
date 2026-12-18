@@ -814,3 +814,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: hero.jpg (senza graffetta) aggiunta al repo in src/assets/ (ultimo frame del video hero).
 
 - 18/12/2026: Video hero sostituito con «Arrara-Grafiche-1923.mp4» (nuova generazione di Gianluca): ricodificato H.264 crf29 + lieve denoise, senza audio, 54 MB -> 4,4 MB, faststart. hero.jpg rifatta dall'ultimo frame del video (stessa composizione, niente dissolvenza).
+
+- 18/12/2026: Tema chiaro/scuro. Nuovi tema.css e tema.js (interruttore luna/sole nell'header di tutte le pagine, scelta salvata in localStorage 'ga-theme'). Senza scelta ogni pagina resta com'era. Home e Contatti (nate scure, body.ga-native-dark) diventano chiare; le altre pagine (sfondo chiaro) diventano blu scuro con filtro invert sulle sezioni di contenuto, immagini/video re-invertiti. Il blocco Processo della home resta scuro anche nel chiaro (onda rossa sotto il testo).
