@@ -848,3 +848,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Azienda: timeline (4 riquadri) alzata sotto il testo, spazi verticali tra i pannelli ridotti.
 - 18/12/2026 — Azienda: bagliore rosso che si muove a caso sui pannelli fotovoltaici della sede (maschera assets/sede-pannelli.webp, 3 gradienti spostati via JS ogni ~3 s; fermo con prefers-reduced-motion).
 - 18/12/2026 — Azienda, sezione I macchinari: 4 foto reali (macchina da stampa, taglio LIYU, Fujifilm Revoria PC1120, plotter Summa) al posto dei segnaposto, griglia 2x2 formato 16:9; assets/macchina-*.webp.
+- 18/12/2026 — Azienda, I macchinari: tassello testo allineato in alto al margine superiore delle foto (az-split--top).

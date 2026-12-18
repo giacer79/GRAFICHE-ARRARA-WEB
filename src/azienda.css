@@ -18,6 +18,7 @@
 .az-cards p{margin:0;color:#c7ced7;font-size:.9rem;line-height:1.45}
 .az-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,80px);align-items:center;scroll-margin-top:90px}
 .az-split--rev .az-copy{order:2}
+.az-split--top{align-items:start}
 .az-copy{color:#111d2d}.az-copy h2{margin:6px 0 16px}
 .az-copy p{color:#515761;line-height:1.5;max-width:460px;margin:0 0 14px}
 .az-addr{font-weight:800;color:#111d2d!important}
