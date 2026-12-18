@@ -824,3 +824,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Vetrina di nuovo scura (sfondo chiaro annullato su richiesta): le 4 card (Boffalora, GEP IULM, Antonino, nuovo Pastel) ritagliate sul blu della home #111d2d con leggero alone centrale e ombra morbida.
 
 - 18/12/2026: Progettazione > Brand identity: i due segnaposto sostituiti con l'immagine Luméa (assets/brand-lumea.webp, 1536x1024) in una colonna sola.
+
+- 18/12/2026: Vetrina, card Antonino: sostituita con la nuova immagine (roll-up, leggii e menu), ritagliata sul blu della home come le altre.
