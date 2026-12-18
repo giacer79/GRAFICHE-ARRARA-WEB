@@ -836,3 +836,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Packaging: posizione finale Luméa come da riferimento dell'utente (grande, inclinata -22°, a sinistra della Pastel, sopra il bordo della card testo); foglie solo in alto.
 - 18/12/2026 — Progettazione: card Packaging con immagine MaleStreet; card Brand identity con immagine Luméa (brand-lumea.webp).
 - 18/12/2026 — Packaging (Produzione): tolte le foglie dall'animazione della scatola Luméa (resta l'ombra).
+- 18/12/2026 — Packaging (Produzione): aggiunte due MaleStreet viste dall'alto (scatola Solid Clean e lattina Prime Wax, ritagliate dalla foto: assets/male-scatola.webp, male-lattina.webp) che scivolano da destra in sequenza, senza sovrapposizioni, con ombra.

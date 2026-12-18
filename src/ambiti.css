@@ -116,4 +116,11 @@
 .prod-fly #scatole.leaves-on .bx-lumea-shadow{opacity:1}
 @media(max-width:900px){.bx-box--lumea{left:-1%;width:50%;bottom:30%}.bx-box--small{left:2%;right:auto;width:36%}}
 .prod-fly #scatole:not(.leaves-on) .bx-lumea-shadow{opacity:0}
-@media(min-width:901px){#scatole .bx-stage{aspect-ratio:1/.98}#scatole .bx-box:not(.bx-box--small):not(.bx-box--lumea){top:33%;width:54%;left:45%}#scatole .bx-box--small{left:6%;right:auto;bottom:6%;width:34%}}
+@media(min-width:901px){#scatole .bx-stage{aspect-ratio:1/.98}#scatole .bx-box:not(.bx-box--small):not(.bx-box--lumea):not(.bx-box--mini){top:33%;width:54%;left:45%}#scatole .bx-box--small{left:6%;right:auto;bottom:6%;width:34%}}
+
+/* MaleStreet viste dall'alto: scatola e lattina a destra di Arrara, sotto la Pastel, senza sovrapposizioni */
+.bx-box--mini{top:auto;margin-top:0;aspect-ratio:auto;z-index:2}
+.bx-box--mini img{object-fit:contain;height:auto}
+.bx-box--m1{left:46%;bottom:9%;width:27%}
+.bx-box--m2{left:77%;bottom:6%;width:19%}
+@media(max-width:900px){.bx-box--m1{left:44%;bottom:1%;width:29%}.bx-box--m2{left:76%;bottom:0;width:21%}}

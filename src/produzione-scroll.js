@@ -17,6 +17,10 @@
       if (sm) targets.push({ el: sm, item: it, stage: stage, dir: -1, final: -14, spin: -330, lag: 0.38, from: 'right', mode: 'box', delay: 0 });
       // Luméa: arriva per ultima dal basso, ruota e si posa; poi spuntano le foglie da sotto
       if (lu) targets.push({ el: lu, item: it, stage: stage, dir: 0, final: -22, spin: 200, lag: 0.5, from: 'bottom', mode: 'box', delay: 0, leaves: true });
+      // MaleStreet (viste dall'alto): scivolano da destra una dopo l'altra, senza ruotare né sovrapporsi
+      var m1 = it.querySelector('.bx-box--m1'), m2 = it.querySelector('.bx-box--m2');
+      if (m1) targets.push({ el: m1, item: it, stage: stage, dir: 1, final: -4, spin: 0, lag: 0.62, from: 'slide', mode: 'box', delay: 0 });
+      if (m2) targets.push({ el: m2, item: it, stage: stage, dir: 1, final: 6, spin: 0, lag: 0.74, from: 'slide', mode: 'box', delay: 0 });
       return;
     }
     add(it.querySelector(':scope > .am-copy'));
@@ -61,13 +65,14 @@
         t.done = eb >= 0.999;
         if (t.leaves && t.done) t.item.classList.add('leaves-on');
         var x = t.dir * inv * (vw * 0.65), y = inv * 60;
+        if (t.from === 'slide') { x = inv * (vw - sr.left + 60); y = 0; }
         if (t.from === 'bottom') { x = 0; y = inv * (sr.height * 0.9); }
         if (t.from === 'right') {
           x = inv * (vw - sr.left + 120);
           y = inv * (sr.height * 0.62);
         }
         t.el.style.opacity = Math.min(1, eb * 4).toFixed(3);
-        t.el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) rotate(' + (t.final + inv * t.spin).toFixed(1) + 'deg) scale(' + (0.5 + 0.5 * eb).toFixed(3) + ')';
+        t.el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) rotate(' + (t.final + inv * t.spin).toFixed(1) + 'deg) scale(' + (t.from === 'slide' ? 1 : 0.5 + 0.5 * eb).toFixed(3) + ')';
         t.el.style.filter = 'drop-shadow(0 ' + (6 + 20 * eb).toFixed(1) + 'px ' + (8 + 24 * eb).toFixed(1) + 'px rgba(10,20,25,' + (0.18 + 0.2 * eb).toFixed(2) + '))';
         return;
       }
