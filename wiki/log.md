@@ -818,3 +818,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Tema chiaro/scuro annullato su richiesta di Gianluca («andava bene prima»): tolti tema.css/tema.js e i riferimenti nelle pagine. Il commit 9635b47f resta nella cronologia se servisse recuperarlo.
 
 - 18/12/2026: Immagine Pastel della vetrina sostituita con il nuovo packaging verde (borsa, scatole, macaron, rotolo adesivi): ritagliata e messa sul fondo scuro comune (blu/bordeaux) delle altre card, con ombra morbida. Un piccolo residuo di marmo dietro il vasetto è stato cancellato a mano.
+
+- 18/12/2026: Vetrina uniformata allo sfondo chiaro (parete crema + marmo) dell'immagine Pastel: Boffalora, GEP IULM e Antonino ritagliati e ricomposti sul fondo crema con ombra morbida; Pastel usa la foto originale fornita da Gianluca.
