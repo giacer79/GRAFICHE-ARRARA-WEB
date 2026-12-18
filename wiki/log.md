@@ -798,3 +798,5 @@ Ordine cronologico, più recente in fondo.
 - 15/12/2026: ripristinata la versione originale senza animazione della donna (index/styles/script tornati allo stato precedente); riallineati anche "+" del tassello web e web-tab.js senza giro del globo.
 - 15/12/2026: pagina Clienti: tolti i numeri accanto ai settori; titoli settori in Helvetica Neue 400 e leggermente più piccoli.
 - 17/12/2026: home: tolta l'animazione in quadricromia del titolo (hero-stampa.css/js); il titolo resta statico, bianco con punto rosso.
+
+- 18/12/2026: Progetti in evidenza (home): 4 immagini scontornate su fondo comune scuro (boffalora, antonino, pastel, progetto-iulm-gep in .webp 1800x1000, centrate 50% 50%) al posto dei vecchi PNG da 2,5-7,6 MB. Recuperate dall'anteprima dell'altra chat (vetrina scura).
