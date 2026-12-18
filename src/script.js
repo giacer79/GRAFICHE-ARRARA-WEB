@@ -147,7 +147,7 @@ const clientsCount=document.querySelector('.clients-count');
 if(clientsCount){
   const target=Number(clientsCount.dataset.clientsCount);
   if(Number.isSafeInteger(target)&&target>0){
-    const formatter=new Intl.NumberFormat('it-IT');
+    const formatter=new Intl.NumberFormat('it-IT',{useGrouping:'always'});
     const show=value=>{clientsCount.textContent=formatter.format(value)};
     const animate=()=>{
       if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){show(target);return}

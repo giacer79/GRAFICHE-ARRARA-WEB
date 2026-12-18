@@ -1,6 +1,6 @@
 /* Pagina Produzione: man mano che si scrolla, box e immagini arrivano da fuori pagina (dai lati) e si compongono.
    Alcuni elementi (immagini principali, gallerie Tabloid e Cartotecnica) invece si aprono in orizzontale da una linea centrale.
-   Animazione legata allo scroll: tornando su, gli elementi ripartono verso l'esterno. */
+   Animazione legata allo scroll, una volta sola: tornando su gli elementi restano al loro posto. */
 (function () {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var root = document.documentElement;
@@ -34,6 +34,7 @@
   targets.forEach(function (t) { t.el.setAttribute('data-fly', ''); });
 
   var vw = innerWidth, vh = innerHeight;
+  var first = true;   // all'apertura: ciò che è già nello schermo è subito completo, si animano solo le sezioni più in basso
   function measure() {
     vw = innerWidth; vh = innerHeight;
     targets.forEach(function (t) { t.el.style.transform = 'none'; t.el.style.clipPath = 'none'; });
@@ -52,12 +53,14 @@
       if (t.mode === 'box') {   // scatole: entrano dai lati ruotando, con ombra che si definisce atterrando; coordinate allo scroll
         var sr = t.stage.getBoundingClientRect();
         var pb = Math.max(0, Math.min(1, (vh * 0.9 - sr.top - t.lag * vh) / (vh * 0.7)));
+        if (first && sr.top < vh) pb = 1;
+        pb = t.best = Math.max(t.best || 0, pb);
         var eb = ease(pb), inv = 1 - eb;
         t.done = eb >= 0.999;
         var x = t.dir * inv * (vw * 0.65), y = inv * 60;
         if (t.from === 'right') {
-          x = inv * inv * (vw - sr.left + 120);
-          y = inv * Math.max(sr.height * 0.95, vh * 0.65);
+          x = inv * (vw - sr.left + 120);
+          y = inv * (sr.height * 0.62);
         }
         t.el.style.opacity = Math.min(1, eb * 4).toFixed(3);
         t.el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) rotate(' + (t.final + inv * t.spin).toFixed(1) + 'deg) scale(' + (0.5 + 0.5 * eb).toFixed(3) + ')';
@@ -68,10 +71,15 @@
       // r.top non dipende dal translateX: il progresso resta stabile
       var start = vh * 0.98 - t.delay * vh * 0.25;
       var p = Math.max(0, Math.min(1, (start - r.top) / (vh * 0.52)));
+      if (scrollY + vh >= root.scrollHeight - 2 && r.top < vh) p = 1;   // fondo pagina: completa
+      if (first && r.top < vh) p = 1;
+      p = t.best = Math.max(t.best || 0, p);
       var e = ease(p);
       if (t.mode === 'open') {   // si apre in orizzontale da una linea centrale, ma solo quando il fondo dell'elemento è già entrato nello schermo
         var base = Math.min(r.bottom, r.top + vh * 0.85);
         var po = Math.max(0, Math.min(1, (vh * 0.98 - t.delay * vh * 0.1 - base) / (vh * 0.3)));
+        if (first && r.top < vh) po = 1;
+        po = t.bestOpen = Math.max(t.bestOpen || 0, po);
         e = ease(po);
         var h = (1 - e) * 50;
         t.el.style.opacity = '1';
@@ -85,6 +93,7 @@
       t.el.style.transform = e >= 0.999 ? 'none' : 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) rotate(' + (t.dir * (1 - e) * 2.2).toFixed(2) + 'deg)';
     });
     boxesDone();
+    first = false;
   }
   function boxesDone() {
     var bs = targets.filter(function (t) { return t.mode === 'box'; });
@@ -93,6 +102,6 @@
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
   addEventListener('scroll', req, { passive: true });
   addEventListener('resize', function () { measure(); req(); });
-  addEventListener('load', function () { measure(); update(); });
+  addEventListener('load', function () { measure(); req(); });
   measure(); update();
 })();
