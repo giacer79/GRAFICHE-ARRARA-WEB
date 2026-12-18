@@ -27,3 +27,16 @@
 @media(max-width:560px){.az-timeline,.az-cards,.az-imgs{grid-template-columns:1fr}.az-ph-wide{aspect-ratio:16/10}}
 .az-tags{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}.az-tags li{border:1px solid #b9bec6;padding:7px 12px;font-size:.74rem;font-weight:700;letter-spacing:.03em;color:#111d2d}
 .az-copy .text-link{color:#111d2d}
+
+/* Sede in primo piano: esce dalla hero e scende sul pannello "La nostra storia" */
+.az-top{position:relative}
+.az-bridge{position:relative;height:0;z-index:3}
+.az-building{position:absolute;right:4.5%;top:0;transform:translateY(-52%);width:53%;height:auto;pointer-events:none;filter:drop-shadow(0 18px 22px rgba(0,0,0,.28))}
+@media(min-width:1001px){
+  .az-story .az-text{grid-template-columns:1fr;max-width:44%;gap:14px}
+  .az-story .az-timeline{margin-top:clamp(40px,5vw,96px)}
+}
+@media(max-width:1000px){
+  .az-bridge{height:auto;margin-top:-6px}
+  .az-building{position:relative;right:auto;transform:none;width:min(92%,720px);margin:0 auto -34px;display:block}
+}
