@@ -806,3 +806,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Home, sezione Esperienza: il segnaposto «n. clienti» (contatore vuoto) sostituito dai nomi dei clienti mostrati nel sito (Boffalora · IULM · Il Banco di Antonino · Pastèl) con link «e molti altri →» alla pagina Clienti. Nessun numero inventato.
 
 - 18/12/2026: Home, Esperienza: contatore «2.200+ clienti» (anima da 0). Numero = cartelle cliente rilevate sul NAS /Volumes/GA (2.251 cartelle A–Z e #, arrotondato per difetto perché possono esserci doppioni).
+
+- 18/12/2026: Video hero sostituito con «Firefly 540584.mp4» (Desktop di Gianluca), ricodificato H.264 senza audio, 8 s, con dissolvenza finale di 1 s verso hero.jpg (ultimo frame ≈ hero.jpg). Niente timbro.
