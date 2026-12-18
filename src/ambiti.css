@@ -121,5 +121,5 @@
 /* MaleStreet viste dall'alto: scatola e lattina a destra di Arrara, sotto la Pastel, senza sovrapposizioni */
 .bx-box--mini{top:auto;margin-top:0;aspect-ratio:auto;z-index:2}
 .bx-box--mini img{object-fit:contain;height:auto}
-.bx-box--m1{left:57%;bottom:3%;width:36%}
-@media(max-width:900px){.bx-box--m1{left:55%;bottom:0;width:40%}}
+.bx-box--m1{left:49%;bottom:3%;width:36%}
+@media(max-width:900px){.bx-box--m1{left:47%;bottom:0;width:40%}}
