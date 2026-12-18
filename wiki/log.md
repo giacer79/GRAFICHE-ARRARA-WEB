@@ -810,3 +810,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Video hero sostituito con «Firefly 540584.mp4» (Desktop di Gianluca), ricodificato H.264 senza audio, 8 s, con dissolvenza finale di 1 s verso hero.jpg (ultimo frame ≈ hero.jpg). Niente timbro.
 
 - 18/12/2026: Tolta la graffetta a destra da hero.jpg (inpainting) e rigenerata la dissolvenza finale del video hero verso la nuova hero.jpg. hero.jpg vive solo sul Mac (dist/assets), non nel repo.
+
+- 18/12/2026: hero.jpg (senza graffetta) aggiunta al repo in src/assets/ (ultimo frame del video hero).
