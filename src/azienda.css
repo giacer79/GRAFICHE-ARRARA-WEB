@@ -37,6 +37,8 @@
   .az-story .az-timeline{margin-top:clamp(40px,5vw,96px)}
 }
 @media(max-width:1000px){
-  .az-bridge{height:auto;margin-top:-6px}
-  .az-building{position:relative;right:auto;transform:none;width:min(92%,720px);margin:0 auto -34px;display:block}
+  .az-top .am-hero{padding-bottom:calc(min(92vw,720px)*.253 + 24px)}
+  .az-bridge{height:0}
+  .az-building{position:absolute;left:50%;right:auto;top:0;transform:translate(-50%,-50%);width:min(92vw,720px)}
+  .az-story{margin-top:0!important;padding-top:calc(min(92vw,720px)*.253 + 16px)!important}
 }
