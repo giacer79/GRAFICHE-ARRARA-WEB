@@ -19,8 +19,8 @@
       if (lu) targets.push({ el: lu, item: it, stage: stage, dir: 0, final: -22, spin: 200, lag: 0.5, from: 'bottom', mode: 'box', delay: 0, leaves: true });
       // MaleStreet (viste dall'alto): scivolano da destra una dopo l'altra, senza ruotare né sovrapporsi
       var m1 = it.querySelector('.bx-box--m1'), m2 = it.querySelector('.bx-box--m2');
-      if (m1) targets.push({ el: m1, item: it, stage: stage, dir: 1, final: -4, spin: 0, lag: 0.62, from: 'slide', mode: 'box', delay: 0 });
-      if (m2) targets.push({ el: m2, item: it, stage: stage, dir: 1, final: 6, spin: 0, lag: 0.74, from: 'slide', mode: 'box', delay: 0 });
+      if (m1) targets.push({ el: m1, item: it, stage: stage, dir: 1, final: 0, spin: 0, lag: 0.62, from: 'slide', mode: 'box', delay: 0 });
+      if (m2) targets.push({ el: m2, item: it, stage: stage, dir: 1, final: 0, spin: 0, lag: 0.74, from: 'slide', mode: 'box', delay: 0 });
       return;
     }
     add(it.querySelector(':scope > .am-copy'));
