@@ -838,3 +838,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Packaging (Produzione): tolte le foglie dall'animazione della scatola Luméa (resta l'ombra).
 - 18/12/2026 — Packaging (Produzione): aggiunte due MaleStreet viste dall'alto (scatola Solid Clean e lattina Prime Wax, ritagliate dalla foto: assets/male-scatola.webp, male-lattina.webp) che scivolano da destra in sequenza, senza sovrapposizioni, con ombra.
 - 18/12/2026 — Progettazione: hero ridotta in altezza (desktop 39,75vw → 31vw, mobile 690 → 560 px) con margini interni più compatti.
+- 18/12/2026 — Progettazione > Brand identity: aggiunta sotto la prima la seconda immagine Luméa (immagine coordinata: biglietti, flyer, coupon) — assets/brand-lumea-coordinata.webp.
