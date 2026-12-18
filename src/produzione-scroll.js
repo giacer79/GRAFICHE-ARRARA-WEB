@@ -11,10 +11,12 @@
     it.classList.remove('pg-reveal');            // niente doppia animazione
     if (it.id === 'scatole') {
       var stage = it.querySelector('.bx-stage');
-      var big = it.querySelector('.bx-box:not(.bx-box--small)'), sm = it.querySelector('.bx-box--small');
+      var big = it.querySelector('.bx-box:not(.bx-box--small):not(.bx-box--lumea)'), sm = it.querySelector('.bx-box--small'), lu = it.querySelector('.bx-box--lumea');
       // scatola grande: entra da destra, finisce a +20°; scatolina bianca: entra da sinistra, finisce a -14° (un po' dopo)
       if (big) targets.push({ el: big, item: it, stage: stage, dir: 1, final: 20, spin: -300, lag: 0, mode: 'box', delay: 0 });
       if (sm) targets.push({ el: sm, item: it, stage: stage, dir: -1, final: -14, spin: -330, lag: 0.38, from: 'right', mode: 'box', delay: 0 });
+      // Luméa: arriva per ultima dal basso, ruota e si posa; poi spuntano le foglie da sotto
+      if (lu) targets.push({ el: lu, item: it, stage: stage, dir: 0, final: -5, spin: 200, lag: 0.5, from: 'bottom', mode: 'box', delay: 0, leaves: true });
       return;
     }
     add(it.querySelector(':scope > .am-copy'));
@@ -57,7 +59,9 @@
         pb = t.best = Math.max(t.best || 0, pb);
         var eb = ease(pb), inv = 1 - eb;
         t.done = eb >= 0.999;
+        if (t.leaves && t.done) t.item.classList.add('leaves-on');
         var x = t.dir * inv * (vw * 0.65), y = inv * 60;
+        if (t.from === 'bottom') { x = 0; y = inv * (sr.height * 0.9); }
         if (t.from === 'right') {
           x = inv * (vw - sr.left + 120);
           y = inv * (sr.height * 0.62);
