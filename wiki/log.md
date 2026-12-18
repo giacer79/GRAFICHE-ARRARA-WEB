@@ -834,3 +834,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Progettazione > Packaging personalizzati: sostituiti i 2 segnaposto con l'immagine MaleStreet (assets/packaging-malestreet.webp).
 - 18/12/2026 — Progettazione: la card Brand identity ha l'immagine MaleStreet come sfondo (design-card--img, velo scuro a sinistra).
 - 18/12/2026 — Packaging: posizione finale Luméa come da riferimento dell'utente (grande, inclinata -22°, a sinistra della Pastel, sopra il bordo della card testo); foglie solo in alto.
+- 18/12/2026 — Progettazione: card Packaging con immagine MaleStreet; card Brand identity con immagine Luméa (brand-lumea.webp).
