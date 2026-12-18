@@ -515,6 +515,3 @@ body.intro-active{overflow:hidden}
 @media(max-width:700px){.hero-content{padding-bottom:62px}.wg-row{margin-top:calc(var(--D)*-.3)}}
 body{overflow-x:clip}
 
-.about-clients--names{display:block;text-decoration:none;font-size:clamp(1.3rem,2.6vw,2.6rem);line-height:1.15;white-space:normal;text-align:right;max-width:34ch;margin-right:3%}
-.about-clients--names .about-more{display:block;font-weight:500;font-size:.55em;color:#fff;margin-top:.35em;letter-spacing:.02em;transition:color .2s}
-.about-clients--names:hover .about-more{color:#ff0f50}

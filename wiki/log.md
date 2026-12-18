@@ -804,3 +804,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: **Versione unificata** (decisione di Gianluca: da ora si usa questa come base). Unite la versione di questa chat e quella dell'altra chat («Richieste multiple e confuse»): dall'altra portati meta SEO/Open Graph e canonical su tutte le pagine, immagini Grande formato in Produzione (gf-*.webp + stili in ambiti.css), card della home in .webp al posto dei PNG pesanti (press, portfolio, building, contact), og-image.jpg, animazione scroll di Produzione una sola volta, numeri con separatore migliaia. Mantenuti qui: titolo hero statico, settori senza numeri, globo/tab web, animazione parola Progettazione, vetrina scura.
 
 - 18/12/2026: Home, sezione Esperienza: il segnaposto «n. clienti» (contatore vuoto) sostituito dai nomi dei clienti mostrati nel sito (Boffalora · IULM · Il Banco di Antonino · Pastèl) con link «e molti altri →» alla pagina Clienti. Nessun numero inventato.
+
+- 18/12/2026: Home, Esperienza: contatore «2.200+ clienti» (anima da 0). Numero = cartelle cliente rilevate sul NAS /Volumes/GA (2.251 cartelle A–Z e #, arrotondato per difetto perché possono esserci doppioni).
