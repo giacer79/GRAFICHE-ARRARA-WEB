@@ -23,8 +23,10 @@
 .az-addr{font-weight:800;color:#111d2d!important}
 .az-imgs{display:grid;grid-template-columns:3fr 2fr;gap:clamp(12px,1.6vw,26px);min-width:0}
 .az-imgs .am-ph{aspect-ratio:4/3}
+.az-imgs--mac{grid-template-columns:1fr 1fr}
+.az-imgs--mac img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 14px 28px -12px rgba(17,29,45,.45)}
 @media(max-width:900px){.az-text,.az-split{grid-template-columns:1fr}.az-split--rev .az-copy{order:0}.az-timeline,.az-cards{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.az-timeline,.az-cards,.az-imgs{grid-template-columns:1fr}.az-ph-wide{aspect-ratio:16/10}}
+@media(max-width:560px){.az-timeline,.az-cards,.az-imgs:not(.az-imgs--mac){grid-template-columns:1fr}.az-ph-wide{aspect-ratio:16/10}}
 .az-tags{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}.az-tags li{border:1px solid #b9bec6;padding:7px 12px;font-size:.74rem;font-weight:700;letter-spacing:.03em;color:#111d2d}
 .az-copy .text-link{color:#111d2d}
 
