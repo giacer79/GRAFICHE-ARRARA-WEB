@@ -846,3 +846,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Azienda: sostituito il segnaposto con l'immagine della sede (assets/sede-arrara.webp, fondo trasparente) che esce dalla hero e scende sul pannello 'La nostra storia'; testo storia su colonna sinistra; su mobile immagine a cavallo hero/pannello.
 - 18/12/2026 — Azienda mobile: sede a cavallo tra hero blu e pannello 'La nostra storia'; spazi sopra/sotto adeguati.
 - 18/12/2026 — Azienda: timeline (4 riquadri) alzata sotto il testo, spazi verticali tra i pannelli ridotti.
+- 18/12/2026 — Azienda: bagliore rosso che si muove a caso sui pannelli fotovoltaici della sede (maschera assets/sede-pannelli.webp, 3 gradienti spostati via JS ogni ~3 s; fermo con prefers-reduced-motion).

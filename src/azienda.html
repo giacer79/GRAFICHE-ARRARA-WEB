@@ -56,7 +56,7 @@
         <nav class="am-jump" aria-label="Sezioni"><a href="#storia">STORIA</a><a href="#valori">COME LAVORIAMO</a><a href="#sede">LA SEDE</a><a href="#reparto-grafico">REPARTO GRAFICO</a><a href="#macchinari">I MACCHINARI</a></nav>
       </div>
     </section>
-    <div class="az-bridge"><img class="az-building" src="assets/sede-arrara.webp" alt="La sede di Grafiche Arrara, con il tetto coperto di pannelli fotovoltaici" width="1741" height="882" loading="eager"></div>
+    <div class="az-bridge"><div class="az-building"><img src="assets/sede-arrara.webp" alt="La sede di Grafiche Arrara, con il tetto coperto di pannelli fotovoltaici" width="1741" height="882" loading="eager"><div class="az-glare" aria-hidden="true"></div></div></div>
     <section class="az-story wrap" id="storia" aria-labelledby="storia-t">
       <div class="az-head"><span class="am-no">01 /</span><h2 id="storia-t">La nostra storia<span class="dot">.</span></h2></div>
       <div class="az-text">
@@ -97,5 +97,15 @@
     <section class="am-cta-band"><div class="wrap"><h2>Vuoi conoscerci di persona<span class="dot">?</span></h2><a class="am-cta am-cta--big" href="mailto:info@grafichearrara.com?subject=Vorrei%20visitare%20Grafiche%20Arrara">VIENI A TROVARCI <span aria-hidden="true">↗</span></a></div></section>
   </main>
   <footer class="footer"><div class="wrap footer-inner"><span>© Grafiche Arrara · dal 1923</span><a href="mailto:info@grafichearrara.com">info@grafichearrara.com</a><a href="#top">TORNA SU ↑</a></div></footer>
+<script>
+/* Bagliore rosso che scorre a caso sui pannelli fotovoltaici della sede */
+(function(){var g=document.querySelector('.az-glare');if(!g)return;
+var r=function(a,b){return Math.round(a+Math.random()*(b-a))};
+function move(){g.style.backgroundPosition=[0,1,2].map(function(){return r(-5,105)+'% '+r(-5,105)+'%'}).join(',');
+g.style.opacity=(.55+Math.random()*.4).toFixed(2)}
+move();
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(move,2600+r(0,800));}
+})();
+</script>
 </body>
 </html>
