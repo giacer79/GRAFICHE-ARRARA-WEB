@@ -16,7 +16,7 @@
       if (big) targets.push({ el: big, item: it, stage: stage, dir: 1, final: 20, spin: -300, lag: 0, mode: 'box', delay: 0 });
       if (sm) targets.push({ el: sm, item: it, stage: stage, dir: -1, final: -14, spin: -330, lag: 0.38, from: 'right', mode: 'box', delay: 0 });
       // Luméa: arriva per ultima dal basso, ruota e si posa; poi spuntano le foglie da sotto
-      if (lu) targets.push({ el: lu, item: it, stage: stage, dir: 0, final: -5, spin: 200, lag: 0.5, from: 'bottom', mode: 'box', delay: 0, leaves: true });
+      if (lu) targets.push({ el: lu, item: it, stage: stage, dir: 0, final: -22, spin: 200, lag: 0.5, from: 'bottom', mode: 'box', delay: 0, leaves: true });
       return;
     }
     add(it.querySelector(':scope > .am-copy'));
