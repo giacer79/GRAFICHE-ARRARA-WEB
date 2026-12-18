@@ -822,3 +822,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Vetrina uniformata allo sfondo chiaro (parete crema + marmo) dell'immagine Pastel: Boffalora, GEP IULM e Antonino ritagliati e ricomposti sul fondo crema con ombra morbida; Pastel usa la foto originale fornita da Gianluca.
 
 - 18/12/2026: Vetrina di nuovo scura (sfondo chiaro annullato su richiesta): le 4 card (Boffalora, GEP IULM, Antonino, nuovo Pastel) ritagliate sul blu della home #111d2d con leggero alone centrale e ombra morbida.
+
+- 18/12/2026: Progettazione > Brand identity: i due segnaposto sostituiti con l'immagine Luméa (assets/brand-lumea.webp, 1536x1024) in una colonna sola.
