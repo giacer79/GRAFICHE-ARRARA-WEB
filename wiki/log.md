@@ -842,3 +842,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Packaging: MaleStreet perfettamente dall'alto (rotazione 0°) e ingrandite del 20%.
 - 18/12/2026 — Packaging: le 2 MaleStreet sostituite da un'unica scatola Electronic World (vista dall'alto, fondo trasparente, ombra) — assets/male-electronic.webp; rimossi male-scatola/male-lattina.
 - 18/12/2026 — Packaging: scatola Electronic World ruotata di 9° a destra, avvicinata alla scatola bianca, ombra spostata a destra.
+- 18/12/2026 — Packaging: aggiunto accenno di spessore (bordo laterale scuro a destra/in basso) alla scatola Electronic World.
