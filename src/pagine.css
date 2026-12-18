@@ -30,8 +30,8 @@
   background:radial-gradient(rgba(24,44,55,.36) .9px,transparent .9px) 0 0/29px 29px,radial-gradient(ellipse 58% 105% at 87% 15%,rgba(215,231,167,.55),transparent 79%),radial-gradient(ellipse 60% 95% at 56% 0%,rgba(129,204,184,.24),transparent 78%),#d1d2d0;
   clip-path:polygon(0 0,100% 0,100% calc(100% - var(--pn-cut)),calc(100% - var(--pn-cut)) 100%,0 100%)}
 /* Azienda */
-.az-story{margin-block:clamp(28px,4vw,60px);padding-block:clamp(32px,3.4vw,60px)}
-.az-values{background:none;padding:clamp(20px,3vw,50px) 0}
+.az-story{margin-block:clamp(14px,2vw,30px);padding-block:clamp(24px,2.4vw,42px)}
+.az-values{background:none;padding:clamp(10px,1.6vw,28px) 0}
 .az-values .az-head{color:#111d2d}
 .az-text{max-width:none}
 /* Clienti */
