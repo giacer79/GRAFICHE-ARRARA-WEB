@@ -826,3 +826,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Progettazione > Brand identity: i due segnaposto sostituiti con l'immagine Luméa (assets/brand-lumea.webp, 1536x1024) in una colonna sola.
 
 - 18/12/2026: Vetrina, card Antonino: sostituita con la nuova immagine (roll-up, leggii e menu), ritagliata sul blu della home come le altre.
+
+- 18/12/2026: Vetrina: Antonino e Pastel usano le immagini originali fornite da Gianluca, con il loro sfondo (niente ritaglio). Boffalora e GEP restano sul blu home.
