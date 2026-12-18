@@ -832,3 +832,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Packaging: Luméa spostata a sinistra della Pastel (sovrapposta leggermente), Arrara in basso a destra; foglie più grandi, fitte e realistiche (gradiente, nervature).
 - 18/12/2026 — Packaging: Luméa più in alto/a sinistra, non tocca la Pastel e si sovrappone alla scatola bianca Arrara; foglie solo su lato sinistro e in alto (nessuna sotto).
 - 18/12/2026 — Progettazione > Packaging personalizzati: sostituiti i 2 segnaposto con l'immagine MaleStreet (assets/packaging-malestreet.webp).
+- 18/12/2026 — Progettazione: la card Brand identity ha l'immagine MaleStreet come sfondo (design-card--img, velo scuro a sinistra).

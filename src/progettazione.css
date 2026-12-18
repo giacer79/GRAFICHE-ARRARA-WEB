@@ -247,3 +247,11 @@ html{overflow-x:clip}
   .design-hero .design-hero-lead{margin-top:18px;max-width:46vw;font-size:clamp(.95rem,2.1vw,1.2rem)}
   .design-hero .text-link{margin-top:20px}
 }
+
+/* card con immagine di sfondo (Brand identity): velo scuro a sinistra per tenere leggibile il testo */
+.design-card--img{background:#4a5462 var(--card-img) center/cover no-repeat;overflow:hidden}
+.design-card--img::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,30,42,.88) 0%,rgba(20,30,42,.55) 45%,rgba(20,30,42,.12) 100%);transition:opacity .35s;pointer-events:none}
+.design-card--img>*{position:relative}
+.design-card--img .design-card-plus{position:absolute}
+.design-card--img:hover::before,.design-card--img:focus-visible::before{opacity:.8}
+.design-card--img:hover,.design-card--img:focus-visible{background:#4a5462 var(--card-img) center/cover no-repeat}
