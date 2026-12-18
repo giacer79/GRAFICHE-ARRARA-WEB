@@ -820,3 +820,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Immagine Pastel della vetrina sostituita con il nuovo packaging verde (borsa, scatole, macaron, rotolo adesivi): ritagliata e messa sul fondo scuro comune (blu/bordeaux) delle altre card, con ombra morbida. Un piccolo residuo di marmo dietro il vasetto è stato cancellato a mano.
 
 - 18/12/2026: Vetrina uniformata allo sfondo chiaro (parete crema + marmo) dell'immagine Pastel: Boffalora, GEP IULM e Antonino ritagliati e ricomposti sul fondo crema con ombra morbida; Pastel usa la foto originale fornita da Gianluca.
+
+- 18/12/2026: Vetrina di nuovo scura (sfondo chiaro annullato su richiesta): le 4 card (Boffalora, GEP IULM, Antonino, nuovo Pastel) ritagliate sul blu della home #111d2d con leggero alone centrale e ombra morbida.
