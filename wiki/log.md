@@ -816,3 +816,5 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026: Video hero sostituito con «Arrara-Grafiche-1923.mp4» (nuova generazione di Gianluca): ricodificato H.264 crf29 + lieve denoise, senza audio, 54 MB -> 4,4 MB, faststart. hero.jpg rifatta dall'ultimo frame del video (stessa composizione, niente dissolvenza).
 
 - 18/12/2026: Tema chiaro/scuro annullato su richiesta di Gianluca («andava bene prima»): tolti tema.css/tema.js e i riferimenti nelle pagine. Il commit 9635b47f resta nella cronologia se servisse recuperarlo.
+
+- 18/12/2026: Immagine Pastel della vetrina sostituita con il nuovo packaging verde (borsa, scatole, macaron, rotolo adesivi): ritagliata e messa sul fondo scuro comune (blu/bordeaux) delle altre card, con ombra morbida. Un piccolo residuo di marmo dietro il vasetto è stato cancellato a mano.
