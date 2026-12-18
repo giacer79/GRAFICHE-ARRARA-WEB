@@ -829,3 +829,4 @@ Ordine cronologico, più recente in fondo.
 
 - 18/12/2026: Vetrina: Antonino e Pastel usano le immagini originali fornite da Gianluca, con il loro sfondo (niente ritaglio). Boffalora e GEP restano sul blu home.
 - 18/12/2026 — Produzione > Scatole e packaging: aggiunta la confezione Luméa (assets/scatola-lumea.webp) all'animazione; arriva per ultima dal basso ruotando e, a fine corsa, spuntano 8 foglie da sotto con ombra a terra (ambiti.css, produzione-scroll.js, produzione.html).
+- 18/12/2026 — Packaging: Luméa spostata a sinistra della Pastel (sovrapposta leggermente), Arrara in basso a destra; foglie più grandi, fitte e realistiche (gradiente, nervature).
