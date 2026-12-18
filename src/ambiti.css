@@ -105,7 +105,7 @@
 @media(max-width:560px){.am-media--grid .am-img--tall{grid-row:auto;grid-column:span 2}}
 
 /* Luméa: terza scatola dell'animazione; a fine corsa spuntano le foglie da sotto la confezione */
-.bx-box--lumea{left:0%;top:auto;bottom:24%;margin-top:0;width:58%;aspect-ratio:1443/934;z-index:3;overflow:visible}
+.bx-box--lumea{left:-1%;top:auto;bottom:30%;margin-top:0;width:47%;aspect-ratio:1443/934;z-index:3;overflow:visible}
 .bx-box--lumea>img{position:relative;z-index:2}
 .bx-lumea-shadow{position:absolute;left:4%;right:0;bottom:-3%;height:12%;z-index:0;border-radius:50%;background:radial-gradient(ellipse at center,rgba(10,20,25,.42),rgba(10,20,25,0) 70%);filter:blur(6px);opacity:1;transition:opacity .8s ease .1s}
 .bx-leaves{position:absolute;inset:0;z-index:1;pointer-events:none}
@@ -114,6 +114,6 @@
 .prod-fly .bx-leaf{transform:translate(-50%,-100%) rotate(calc(var(--r) * .55)) scale(0);opacity:0;transition:transform .9s cubic-bezier(.25,1.45,.4,1) var(--d),opacity .35s ease var(--d)}
 .prod-fly #scatole.leaves-on .bx-leaf{transform:translate(-50%,-100%) rotate(var(--r)) scale(var(--s));opacity:1}
 .prod-fly #scatole.leaves-on .bx-lumea-shadow{opacity:1}
-@media(max-width:900px){.bx-box--lumea{left:0;width:62%;bottom:22%}.bx-box--small{left:auto;right:3%;width:32%}}
+@media(max-width:900px){.bx-box--lumea{left:-1%;width:50%;bottom:30%}.bx-box--small{left:2%;right:auto;width:36%}}
 .prod-fly #scatole:not(.leaves-on) .bx-lumea-shadow{opacity:0}
-@media(min-width:901px){#scatole .bx-stage{aspect-ratio:1/.98}#scatole .bx-box:not(.bx-box--small):not(.bx-box--lumea){top:36%;width:54%;left:44%}#scatole .bx-box--small{left:auto;right:4%;bottom:0;width:30%}}
+@media(min-width:901px){#scatole .bx-stage{aspect-ratio:1/.98}#scatole .bx-box:not(.bx-box--small):not(.bx-box--lumea){top:36%;width:54%;left:44%}#scatole .bx-box--small{left:2%;right:auto;bottom:0;width:36%}}
