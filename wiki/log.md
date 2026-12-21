@@ -850,3 +850,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Azienda, sezione I macchinari: 4 foto reali (macchina da stampa, taglio LIYU, Fujifilm Revoria PC1120, plotter Summa) al posto dei segnaposto, griglia 2x2 formato 16:9; assets/macchina-*.webp.
 - 18/12/2026 — Azienda, I macchinari: tassello testo allineato in alto al margine superiore delle foto (az-split--top).
 - 21/12/2026 — Home: eliminato il video/animazione di introduzione (overlay, script intro-onda.js e intro-audio.js, tre video intro-*.mp4); la home parte direttamente dall'hero. CSS dell'intro rimasto inutilizzato in styles.css.
+- 21/12/2026 — Barra laterale: ogni voce prende il colore della fascia che le scorre sotto (sidenav.js campiona lo sfondo dietro la barra; testo chiaro/scuro in base alla luminosità; voce attiva resta rossa).
