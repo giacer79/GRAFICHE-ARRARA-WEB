@@ -8,7 +8,7 @@
   document.documentElement.classList.add('wt-js');
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
-      if (e.isIntersecting) { var t = e.target; t.classList.add('is-in'); io.unobserve(t); setTimeout(function () { t.classList.add('is-live'); }, 1000); }
+      if (e.isIntersecting) { var t = e.target; io.unobserve(t); setTimeout(function () { t.classList.add('is-in'); }, 450); setTimeout(function () { t.classList.add('is-live'); }, 1650); }
     });
   }, { threshold: 0.35 });
   rows.forEach(function (r) { io.observe(r); });
