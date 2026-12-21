@@ -851,3 +851,4 @@ Ordine cronologico, più recente in fondo.
 - 18/12/2026 — Azienda, I macchinari: tassello testo allineato in alto al margine superiore delle foto (az-split--top).
 - 21/12/2026 — Home: eliminato il video/animazione di introduzione (overlay, script intro-onda.js e intro-audio.js, tre video intro-*.mp4); la home parte direttamente dall'hero. CSS dell'intro rimasto inutilizzato in styles.css.
 - 21/12/2026 — Barra laterale: ogni voce prende il colore della fascia che le scorre sotto (sidenav.js campiona lo sfondo dietro la barra; testo chiaro/scuro in base alla luminosità; voce attiva resta rossa).
+- 21/12/2026 — Barra laterale: vetro sfocato semitrasparente sopra il colore di fascia, così mostra anche le tinte delle onde rosa/rosse (fascia Un processo completo).

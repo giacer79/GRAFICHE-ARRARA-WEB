@@ -42,7 +42,8 @@
       if (l._k === key) continue;
       l._k = key;
       var lum = (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255, dark = lum < 0.55, s = l.style;
-      s.setProperty('--bg', 'rgb(' + key + ')');
+      s.setProperty('--bg', 'rgba(' + key + ',.38)');
+      s.setProperty('--ts', dark ? '0 1px 3px rgba(0,0,0,.45)' : 'none');
       s.setProperty('--fg', dark ? '#fff' : '#111d2d');
       s.setProperty('--ln', dark ? 'rgba(255,255,255,.22)' : 'rgba(17,29,45,.22)');
       s.setProperty('--hv', dark ? 'rgba(255,255,255,.14)' : 'rgba(17,29,45,.1)');
