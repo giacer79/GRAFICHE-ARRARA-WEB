@@ -57,7 +57,9 @@
     targets.forEach(function (t) {
       if (t.mode === 'box') {   // scatole: entrano dai lati ruotando, con ombra che si definisce atterrando; coordinate allo scroll
         var sr = t.stage.getBoundingClientRect();
-        var pb = Math.max(0, Math.min(1, (vh * 0.9 - sr.top - t.lag * vh) / (vh * 0.7)));
+        // parte quando la sezione sbuca dal basso e finisce, per tutte le scatole, quando è centrata nello schermo
+        var s0 = vh * 0.95, end = vh / 2 - sr.height / 2, span = Math.max(80, s0 - end);
+        var pb = Math.max(0, Math.min(1, (s0 - sr.top - t.lag * span * 0.5) / (span * (1 - t.lag * 0.5))));
         if (first && sr.top < vh) pb = 1;
         pb = t.best = Math.max(t.best || 0, pb);
         var eb = ease(pb), inv = 1 - eb;
