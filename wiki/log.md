@@ -853,3 +853,4 @@ Ordine cronologico, più recente in fondo.
 - 21/12/2026 — Barra laterale: ogni voce prende il colore della fascia che le scorre sotto (sidenav.js campiona lo sfondo dietro la barra; testo chiaro/scuro in base alla luminosità; voce attiva resta rossa).
 - 21/12/2026 — Barra laterale: vetro sfocato semitrasparente sopra il colore di fascia, così mostra anche le tinte delle onde rosa/rosse (fascia Un processo completo).
 - 21/12/2026 — Packaging (Produzione): l'animazione delle scatole parte quando la sezione sbuca dal basso e si completa, per tutte, quando la sezione è centrata nello schermo (produzione-scroll.js).
+- 21/12/2026 — Banner semplice "Ti serve anche un sito web?" (testo + bottone verso servizio-web.html) subito dopo l'hero di Progettazione, Progettazione-ambiti e Produzione (.web-banner in styles.css).
