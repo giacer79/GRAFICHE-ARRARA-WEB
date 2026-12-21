@@ -516,14 +516,17 @@ body.intro-active{overflow:hidden}
 body{overflow-x:clip}
 
 
-/* Tassello "Ti serve anche un sito web?": a cavallo del bordo inferiore dell'hero, entra da destra (non sulla home) */
+/* Tassello "Ti serve anche un sito web?": stessa barra della home (senza globo), a cavallo dell'hero, parte da destra */
 .web-tile-row{position:relative;height:0;z-index:6;margin-block:0;padding:0;overflow-x:clip;overflow-y:visible}
-.web-tile{position:absolute;right:0;top:0;display:flex;flex-direction:column;gap:5px;width:min(100%,440px);box-sizing:border-box;padding:20px 26px 20px 30px;background:#111d2d;color:#fff;clip-path:polygon(16px 0,100% 0,100% 100%,0 100%,0 16px);transform:translateY(var(--ty,-50%));box-shadow:0 18px 40px -14px rgba(0,0,0,.5);transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .6s ease,background .2s}
-.web-tile::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:#e62d39}
-.web-tile-kicker{font-size:.64rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#00efff}
-.web-tile strong{font-size:clamp(1.15rem,1.7vw,1.5rem);letter-spacing:-.01em;line-height:1.15}
-.web-tile-go{font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ff5c82;margin-top:4px}
-.web-tile:hover,.web-tile:focus-visible{background:#18283d}
-.wt-js .web-tile-row:not(.is-in) .web-tile{transform:translate(115%,var(--ty,-50%));opacity:0}
-.wt-js .web-tile-row.is-in .web-tile{transform:translateY(var(--ty,-50%));opacity:1}
+.web-tile{position:absolute;right:0;top:0;display:block;width:min(100%,430px);height:clamp(50px,3.9vw,64px);color:#fff;transform:translateY(var(--ty,-50%))}
+.web-tile-in{height:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 10px 0 clamp(20px,2vw,30px);border-radius:12px;background:linear-gradient(90deg,#7a0f3a 0%,#bf1049 42%,#e8154f 100%);box-shadow:inset 0 0 22px rgba(255,170,185,.28),inset 0 1px 0 rgba(255,210,220,.35);transition:transform 1.05s cubic-bezier(.22,.8,.2,1)}
+.web-tile strong{font-family:Averta,Arial,sans-serif;font-weight:900;letter-spacing:-.02em;font-size:clamp(.95rem,1.15vw,1.3rem);line-height:1.08;min-width:0}
+.wt-js .web-tile-row:not(.is-in) .web-tile-in{transform:translateX(115%)}
+.wt-js .web-tile-row.is-in .web-tile-in{transform:none}
+.web-tile-row.is-live .web-tile{animation:wg-glow 2.6s ease-in-out infinite}
+.web-tile-row.is-live .web-tile-in{animation:wg-pulse 2.6s ease-in-out infinite}
+.web-tile:hover .web-tile-in,.web-tile:focus-visible .web-tile-in{animation:none;filter:brightness(1.12)}
+.web-tile:hover .wg-go,.web-tile:focus-visible .wg-go{transform:rotate(90deg)}
+.web-tile:focus-visible{outline:2px solid #fff;outline-offset:3px}
 @media(max-width:560px){.web-tile{width:100%;--ty:-22%}.web-tile-row{margin-bottom:30px}}
+@media(prefers-reduced-motion:reduce){.web-tile-in{transition:none}.web-tile-row.is-live .web-tile,.web-tile-row.is-live .web-tile-in{animation:none}}
