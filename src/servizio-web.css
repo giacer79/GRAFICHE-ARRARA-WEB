@@ -112,3 +112,18 @@
  .sw-win--phone{flex:.55 1 0;max-width:130px}
 }
 @media(prefers-reduced-motion:reduce){.sw-win{transition:none}.sw-wins.is-in .sw-box{animation:none}}
+
+/* Finestre web "vere": screenshot di siti reali, browser chiaro; su desktop compaiono solo al passaggio del mouse sull'immagine della sezione */
+.sw-box{background:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 1.4em 3em rgba(0,0,0,.5),0 0 2em rgba(0,239,255,.14)}
+.sw-bar{background:#e9ecf0;border-bottom:1px solid #d3d8de;padding:.5em .7em}
+.sw-bar b{background:#fff;color:#4a5560;font:500 .62em/1.3 Arial,Helvetica,sans-serif;padding:.28em .8em;border:1px solid #d9dee4}
+.sw-nav{display:flex;gap:.35em;margin-left:.3em;order:3}.sw-nav s{width:.8em;height:.8em;border-radius:50%;background:#c3c9d0}
+.sw-bar b{order:2}
+.sw-shot{display:block;width:100%;height:auto}
+.sw-win--phone .sw-box{border-radius:1.5em;border:.35em solid #14181d;background:#14181d;box-shadow:0 1.2em 2.6em rgba(0,0,0,.5),0 0 2em rgba(0,239,255,.14)}
+.sw-win--phone .sw-shot{border-radius:1.1em}
+@media(min-width:901px){
+ .sw-wins:not(.is-in) .sw-win{transition-duration:.25s;transition-delay:0s}
+ .sw-wins.is-in .sw-box{animation-name:swFloat}
+}
+@media(max-width:900px){.sw-wins{background:#111d2d}}
