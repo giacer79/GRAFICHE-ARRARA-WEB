@@ -65,7 +65,7 @@
 @media(min-width:901px){.sw-stage{margin-bottom:calc(-1*min(12.4vw,223px))}}
 
 /* Bagliore azzurro che si muove a caso sullo schermo del monitor */
-.sw-glow{position:absolute;left:23.3%;top:27.6%;width:57.4%;height:31.6%;overflow:hidden;border-radius:.6% / 1%;pointer-events:none;mix-blend-mode:screen}
-.sw-glow i{position:absolute;left:0;top:0;width:55%;height:95%;border-radius:50%;background:radial-gradient(closest-side,rgba(120,214,255,.7),rgba(60,160,255,.3) 55%,transparent 100%);filter:blur(18px);transform:translate(var(--x,10%),var(--y,10%));transition:transform var(--t,4s) ease-in-out,opacity var(--t,4s) ease-in-out;opacity:.8;will-change:transform}
-.sw-glow i+i{width:38%;height:70%;background:radial-gradient(closest-side,rgba(190,235,255,.5),rgba(90,190,255,.18) 60%,transparent 100%)}
+.sw-glow{position:absolute;left:23.56%;top:27.86%;width:56.94%;height:30.87%;overflow:hidden;pointer-events:none;mix-blend-mode:screen;-webkit-mask:url(assets/sw-glow-mask.png) center/100% 100% no-repeat;mask:url(assets/sw-glow-mask.png) center/100% 100% no-repeat}
+.sw-glow i{position:absolute;left:0;top:0;width:55%;height:95%;border-radius:50%;background:radial-gradient(closest-side,rgba(50,180,255,.85),rgba(20,130,255,.38) 55%,transparent 100%);filter:blur(18px);transform:translate(var(--x,10%),var(--y,10%));transition:transform var(--t,4s) ease-in-out,opacity var(--t,4s) ease-in-out;opacity:.8;will-change:transform}
+.sw-glow i+i{width:38%;height:70%;background:radial-gradient(closest-side,rgba(90,205,255,.7),rgba(30,150,255,.24) 60%,transparent 100%)}
 @media(prefers-reduced-motion:reduce){.sw-glow i{transition:none}}
