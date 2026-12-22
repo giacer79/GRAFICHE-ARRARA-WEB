@@ -29,7 +29,12 @@
     setTimeout(function(){img.complete&&img.naturalWidth?go():img.addEventListener('load',go,{once:true})},delay);
   }
   var cards=[].slice.call(document.querySelectorAll('.sw-card'));
-  function showCards(){cards.forEach(function(c,i){setTimeout(function(){c.classList.add('is-in')},i*180)})}
+  function showCards(){
+    cards.forEach(function(c,i){setTimeout(function(){c.classList.add('is-in')},i*180)});
+    /* ultimo elemento della sequenza: il bagliore azzurro sullo schermo */
+    var g=document.querySelector('.sw-glow');
+    if(g)setTimeout(function(){g.classList.add('is-on')},cards.length*180+700);
+  }
   function fire(){
     if(fired)return;fired=true;
     objs.forEach(function(o,i){pix(o,DELAY[i]||0)});

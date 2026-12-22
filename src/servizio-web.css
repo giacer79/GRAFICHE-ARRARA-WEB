@@ -69,3 +69,6 @@
 .sw-glow i{position:absolute;left:0;top:0;width:55%;height:95%;border-radius:50%;background:radial-gradient(closest-side,rgba(50,180,255,.85),rgba(20,130,255,.38) 55%,transparent 100%);filter:blur(18px);transform:translate(var(--x,10%),var(--y,10%));transition:transform var(--t,4s) ease-in-out,opacity var(--t,4s) ease-in-out;opacity:.8;will-change:transform}
 .sw-glow i+i{width:38%;height:70%;background:radial-gradient(closest-side,rgba(90,205,255,.7),rgba(30,150,255,.24) 60%,transparent 100%)}
 @media(prefers-reduced-motion:reduce){.sw-glow i{transition:none}}
+
+.sw-px .sw-glow{opacity:0;transition:opacity 2s ease}
+.sw-px .sw-glow.is-on{opacity:1}

@@ -882,3 +882,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web (mobile ≤900px): punti elenco spostati sotto ogni categoria nella parte blu scura; la fascia azzurra resta solo con "Ti serve anche un sito?"; aggiunto overflow-x:clip per evitare scroll orizzontale.
 - 22/12/2026 — servizio-web: bagliore azzurro che si muove a caso sullo schermo del monitor (sw-glow.js + .sw-glow in servizio-web.css), sotto le 3 immagini; fermo se prefers-reduced-motion.
 - 22/12/2026 — servizio-web: bagliore limitato alla sola zona nera dello schermo (maschera assets/sw-glow-mask.png: esclude cornice e nastri), colore azzurro più saturo.
+- 22/12/2026 — servizio-web: il bagliore azzurro compare per ultimo (dissolvenza 2 s dopo la comparsa dei testi; sw-pixel.js + .sw-px .sw-glow).
