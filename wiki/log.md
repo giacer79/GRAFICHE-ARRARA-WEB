@@ -870,3 +870,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: le 3 grafiche partono da sole dopo 1,5 s (pixel), poi compaiono titoletti e testi.
 - 22/12/2026 — servizio-web: avvio animazione dopo 1 s (era 1,5 s).
 - 22/12/2026 — servizio-web: creata in Design la tavola statica "Anche online — Grafiche Arrara" (artifact 83e724ae-a9cc-42ac-8b5b-9ae36f6f369c), stesse immagini e testi del sito.
+- 22/12/2026 — tassello "Ti serve anche un sito web?": ora azzurro come l'hero (testo navy, + su cerchio navy); tolta l'animazione ripetuta (glow/pulse), resta solo l'ingresso da destra.

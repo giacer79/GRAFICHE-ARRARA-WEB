@@ -518,16 +518,14 @@ body{overflow-x:clip}
 
 /* Tassello "Ti serve anche un sito web?": stessa barra della home (senza globo), a cavallo dell'hero, parte da destra */
 .web-tile-row{position:relative;height:0;z-index:6;margin-block:0;padding:0;overflow-x:clip;overflow-y:visible}
-.web-tile{position:absolute;right:0;top:0;display:block;width:min(100%,318px);height:clamp(48px,3.7vw,60px);color:#fff;transform:translateY(var(--ty,-50%))}
-.web-tile-in{height:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 10px 0 clamp(20px,2vw,30px);border-radius:12px;background:linear-gradient(90deg,#7a0f3a 0%,#bf1049 42%,#e8154f 100%);box-shadow:inset 0 0 22px rgba(255,170,185,.28),inset 0 1px 0 rgba(255,210,220,.35);transition:transform 1.05s cubic-bezier(.22,.8,.2,1)}
+.web-tile{position:absolute;right:0;top:0;display:block;width:min(100%,318px);height:clamp(48px,3.7vw,60px);color:#111d2d;transform:translateY(var(--ty,-50%))}
+.web-tile-in{height:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 10px 0 clamp(20px,2vw,30px);border-radius:12px;background:linear-gradient(100deg,#bce6ff 0%,#b4e4fb 45%,#b2ccff 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 4px 18px rgba(0,0,0,.22)}
 .web-tile strong{font-family:Averta,Arial,sans-serif;font-weight:900;letter-spacing:-.02em;font-size:clamp(.95rem,1.15vw,1.3rem);line-height:1.08;min-width:0}
 .wt-js .web-tile-row:not(.is-in) .web-tile-in{transform:translateX(130%)}
 .wt-js .web-tile-row.is-in .web-tile-in{animation:wt-in 1.1s cubic-bezier(.22,.8,.2,1) both}
 @keyframes wt-in{from{transform:translateX(130%)}to{transform:none}}
-.web-tile-row.is-live .web-tile{animation:wg-glow 2.6s ease-in-out infinite}
-.web-tile-row.is-live .web-tile-in{animation:wg-pulse 2.6s ease-in-out infinite}
-.web-tile:hover .web-tile-in,.web-tile:focus-visible .web-tile-in{animation:none;filter:brightness(1.12)}
+.web-tile:hover .web-tile-in,.web-tile:focus-visible .web-tile-in{filter:brightness(1.05) saturate(1.1)}
+.web-tile .wg-go{background:#111d2d;color:#fff}
 .web-tile:hover .wg-go,.web-tile:focus-visible .wg-go{transform:rotate(90deg)}
-.web-tile:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.web-tile:focus-visible{outline:2px solid #111d2d;outline-offset:3px}
 @media(max-width:560px){.web-tile{width:100%;--ty:-22%}.web-tile-row{margin-bottom:30px}}
-@media(prefers-reduced-motion:reduce){.web-tile-row.is-live .web-tile,.web-tile-row.is-live .web-tile-in{animation:none}}
