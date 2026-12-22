@@ -49,3 +49,4 @@
   .az-building{position:absolute;left:50%;right:auto;top:0;transform:translate(-50%,-50%);width:min(92vw,720px)}
   .az-story{margin-top:0!important;padding-top:calc(min(92vw,720px)*.253 + 16px)!important}
 }
+#macchinari{align-items:stretch}
