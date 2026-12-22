@@ -530,3 +530,14 @@ body{overflow-x:clip}
 
 /* Onda "Un processo completo": la sezione cresce quanto serve a mostrare tutta l'onda, senza tagliarla sotto */
 @media(min-width:1001px){.process{min-height:max(425px,calc(max(115vw,900px)*.349 - 60px))}}
+
+/* Nessuno scorrimento orizzontale: le animazioni di ingresso (elementi che arrivano da destra) non allargano più la pagina */
+html,body{overflow-x:clip}
+
+/* Mobile: aree di tocco di almeno 44px (link piccoli, pulsanti, casella di spunta) */
+@media(max-width:900px){
+  .footer a,.text-link,.sw-more,.pill,.am-cta,.am-jump a{min-height:44px;display:inline-flex;align-items:center}
+  .footer a{padding-block:4px}
+  input[type=checkbox]{width:24px;height:24px}
+  .leaflet-control-attribution a{padding:10px 2px}
+}
