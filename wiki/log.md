@@ -884,3 +884,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: bagliore limitato alla sola zona nera dello schermo (maschera assets/sw-glow-mask.png: esclude cornice e nastri), colore azzurro più saturo.
 - 22/12/2026 — servizio-web: il bagliore azzurro compare per ultimo (dissolvenza 2 s dopo la comparsa dei testi; sw-pixel.js + .sw-px .sw-glow).
 - 22/12/2026 — progettazione-ambiti: nella sezione COMUNICAZIONE inserita l'immagine Comune di Magenta (assets/comunicazione-magenta.webp) al posto dei due segnaposto, stesso schema di MaleStreet.
+- 22/12/2026 — home, "Progetti in evidenza": la card COMUNICAZIONE ora mostra l'immagine Comune di Magenta (assets/comunicazione-magenta.webp) al posto della brochure di Boffalora (card, didascalia e finestra di dettaglio in script.js). Annullato l'inserimento in progettazione-ambiti (tornati i segnaposto).
