@@ -50,3 +50,5 @@
   .az-story{margin-top:0!important;padding-top:calc(min(92vw,720px)*.253 + 16px)!important}
 }
 #macchinari{align-items:stretch}
+/* Pulsanti sezioni sempre tutti visibili: a larghezze medie vanno a capo prima della sede */
+@media(min-width:1001px) and (max-width:1400px){.az-top .am-jump{max-width:46%}}
