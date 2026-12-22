@@ -3,8 +3,8 @@
   var root=document.documentElement;if(!root.classList.contains('sw-px'))return;
   var art=document.querySelector('.sw-art');if(!art||!('IntersectionObserver' in window))return;
   var objs=[].slice.call(art.querySelectorAll('img.sw-obj'));
-  var STEPS=[56,36,24,15,9,5,3,1];            // dimensione dei "pixel" (1 = nitido)
-  var DELAY=[250,1000,1750], DUR=1000;
+  var STEPS=[48,24,12,6,3,1];            // dimensione dei "pixel" (1 = nitido)
+  var DELAY=[100,420,740], DUR=450;
   function run(img,delay){
     var go=function(){
       var w=img.naturalWidth,h=img.naturalHeight;if(!w){return}

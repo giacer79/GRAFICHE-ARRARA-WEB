@@ -861,4 +861,5 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web.html rifatta sul disegno ANCHE_ONLINE.pdf: hero azzurra con onda, scena scura con negozio/landing/coordinato (assets/sw-stage.webp, sw-hero-blob.webp), didascalie riposizionate, dettagli e CTA sotto. Nuovo servizio-web.css.
 - 22/12/2026 — servizio-web: hero molto più sottile (titolo su una riga, altezza ~280px).
 - 22/12/2026 — servizio-web: hero a mezza altezza (~446px, titolo su due righe).
-- 22/12/2026 — servizio-web: le 3 immagini (negozio, landing, coordinato) separate dalla scena e animate con comparsa a pixel all'apertura (sw-pixel.js, assets/sw-obj-*.webp, sw-stage-bg.webp). Su mobile e con riduzione movimento restano statiche.
+- 22/12/2026 — servizio-web: le 3 immagini (negozio, landing, coordinato) separate dalla scena e animate con comparsa a pixel all'apertura (sw-pixel.js veloce ~0,5s, assets/sw-obj-*.webp, sw-stage-bg.webp). Su mobile e con riduzione movimento restano statiche.
+- 22/12/2026 — servizio-web: animazione a pixel più veloce (0,45s per immagine, stacco 0,3s).
