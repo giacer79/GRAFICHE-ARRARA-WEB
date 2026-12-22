@@ -879,3 +879,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: la fascia azzurra e tutto quello che c'è sotto salgono: ora la fascia parte poco sotto il testo "unico referente" (scena tagliata in basso, solo desktop).
 - 22/12/2026 — servizio-web: hero azzurra ridotta in altezza del 10% (446→401 px a 1440).
 - 22/12/2026 — servizio-web: immagine azzurra dell'hero ridotta (larghezza 48% → 40%).
+- 22/12/2026 — servizio-web (mobile ≤900px): punti elenco spostati sotto ogni categoria nella parte blu scura; la fascia azzurra resta solo con "Ti serve anche un sito?"; aggiunto overflow-x:clip per evitare scroll orizzontale.
