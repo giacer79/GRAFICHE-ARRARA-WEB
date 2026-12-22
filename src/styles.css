@@ -527,3 +527,6 @@ body{overflow-x:clip}
 .web-tile:hover .wg-go,.web-tile:focus-visible .wg-go{transform:rotate(90deg)}
 .web-tile:focus-visible{outline:2px solid #111d2d;outline-offset:3px}
 @media(max-width:560px){.web-tile{width:100%;--ty:-22%}.web-tile-row{margin-bottom:30px}}
+
+/* Onda "Un processo completo": la sezione cresce quanto serve a mostrare tutta l'onda, senza tagliarla sotto */
+@media(min-width:1001px){.process{min-height:max(425px,calc(max(115vw,900px)*.349 - 60px))}}
