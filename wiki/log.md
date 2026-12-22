@@ -865,3 +865,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: animazione a pixel più veloce (0,45s per immagine, stacco 0,3s).
 - 22/12/2026 — servizio-web: sequenza scena — all'apertura compare il monitor e si aggiungono le 3 fasce (strati sw-l-*.webp su sw-stage-base.webp), allo scroll le 3 immagini compaiono a pixel in sequenza (sw-pixel.js). Funziona anche su mobile.
 - 22/12/2026 — servizio-web: eliminati i riquadri netti (bagliori di negozio/landing con bordi sfumati, strato finale unico sw-l-all.webp con bordi ammorbiditi).
+- 22/12/2026 — servizio-web: monitor e fasce fissi, senza animazione (unico sfondo sw-l-all.webp); resta solo la comparsa a pixel delle 3 immagini allo scroll. Rimossi gli strati sw-l-mon/left/top/ring e sw-stage-base.
