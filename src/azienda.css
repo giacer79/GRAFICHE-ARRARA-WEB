@@ -47,8 +47,12 @@
   .az-top .am-hero{padding-bottom:calc(min(92vw,720px)*.253 + 24px)}
   .az-bridge{height:0}
   .az-building{position:absolute;left:50%;right:auto;top:0;transform:translate(-50%,-50%);width:min(92vw,720px)}
-  .az-story{margin-top:0!important;padding-top:calc(min(92vw,720px)*.253 + 16px)!important}
+  .az-story{margin-top:0!important;padding-top:calc(min(92vw,720px)*.253 + 76px)!important}
+  .az-bridge+.web-tile-row .web-tile{top:calc(min(92vw,720px)*.253 + 8px + 24px)}
 }
 #macchinari{align-items:stretch}
 /* Pulsanti sezioni sempre tutti visibili: a larghezze medie vanno a capo prima della sede */
 @media(min-width:1001px) and (max-width:1400px){.az-top .am-jump{max-width:46%}}
+
+/* Tassello sito web: sotto l'immagine della sede (non sopra) */
+@media(min-width:1001px){.az-bridge+.web-tile-row .web-tile{top:calc(26.85vw*.48 + 10px + 28px)}}
