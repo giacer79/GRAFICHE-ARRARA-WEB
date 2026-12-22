@@ -59,7 +59,7 @@
 
 
 .sw-px .sw-card{opacity:0;transform:translateY(14px)}
-.sw-px .sw-card.is-in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.sw-px .sw-card.is-in{opacity:1;transform:none;transition:opacity 1s ease,transform 1s cubic-bezier(.16,.84,.3,1)}
 
 /* La fascia azzurra sale: parte appena sotto il testo "unico referente" */
 @media(min-width:901px){.sw-stage{margin-bottom:calc(-1*min(12.4vw,223px))}}
@@ -75,8 +75,9 @@
 
 /* Finestre web: due per ciascuna sezione, compaiono quando la sezione passa nello schermo */
 .sw-wins{position:absolute;inset:0;z-index:4;pointer-events:none}
-.sw-win{position:absolute;left:var(--x);top:var(--y);width:var(--w);font-size:calc(var(--w) / 21);opacity:0;transform:translate(var(--dx,30px),var(--dy,0)) scale(.92);transition:opacity .7s ease var(--d,0s),transform .8s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
+.sw-win{position:absolute;left:var(--x);top:var(--y);width:var(--w);font-size:calc(var(--w) / 21);opacity:0;transform:translate(var(--dx,30px),var(--dy,0)) scale(.92);transition:opacity .9s ease var(--d,0s),transform 1.1s cubic-bezier(.16,.84,.3,1) var(--d,0s)}
 .sw-wins.is-in .sw-win{opacity:1;transform:none}
+.sw-win{will-change:opacity,transform}
 .sw-box{border-radius:.7em;overflow:hidden;background:#0d1b2b;border:1px solid rgba(255,255,255,.2);box-shadow:0 1.2em 2.6em rgba(0,0,0,.45),0 0 2.2em rgba(0,239,255,.16)}
 .sw-wins.is-in .sw-box{animation:swFloat 7s ease-in-out infinite;animation-delay:var(--d,0s)}
 @keyframes swFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-.5em)}}
