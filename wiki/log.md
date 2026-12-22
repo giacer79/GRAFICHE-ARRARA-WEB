@@ -875,3 +875,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — azienda: il tassello "I macchinari" arriva fino al bordo inferiore delle immagini (stessa altezza).
 - 22/12/2026 — azienda: i 5 pulsanti sezione (STORIA…I MACCHINARI) restano tutti visibili anche a larghezze medie (1000–1400 px): vanno a capo prima della sede, che li copriva.
 - 22/12/2026 — servizio-web: fascia azzurra "Cosa include" con taglio basso alzato (meno spazio sotto SCRIVICI, prima del footer).
+- 22/12/2026 — servizio-web: linea netta (non sfumata) tra scena e fascia azzurra; eliminati i 3 pulsanti RICHIEDI UN PREVENTIVO/PARLIAMONE e la voce "Raccolta di contatti" (commenti).
