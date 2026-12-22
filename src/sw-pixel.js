@@ -4,11 +4,11 @@
 (function(){
   var root=document.documentElement;if(!root.classList.contains('sw-px'))return;
   var scene=document.querySelector('.sw-scene');if(!scene)return;
-  var layers=[].slice.call(scene.querySelectorAll('img.sw-l'));
+  var layers=[].slice.call(scene.querySelectorAll('img.sw-l:not(.sw-l--all)')),allL=scene.querySelector('.sw-l--all');
   var objs=[].slice.call(scene.querySelectorAll('img.sw-obj'));
   /* --- 1) strati: monitor, poi fasce sinistra, alto, destra --- */
   var LD=[200,900,1300,1700];
-  function start(){layers.forEach(function(l,i){l.loading='eager';setTimeout(function(){l.classList.add('is-in')},LD[i]||0)})}
+  function start(){layers.forEach(function(l,i){l.loading='eager';setTimeout(function(){l.classList.add('is-in')},LD[i]||0)});if(allL){allL.loading='eager';setTimeout(function(){allL.classList.add('is-in')},LD[3]+800)}}
   var bg=scene.querySelector('.sw-bg');bg.loading='eager';
   (bg.complete&&bg.naturalWidth)?start():bg.addEventListener('load',start,{once:true});
   /* --- 2) immagini a pixel allo scroll --- */

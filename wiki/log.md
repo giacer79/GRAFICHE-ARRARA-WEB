@@ -864,3 +864,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: le 3 immagini (negozio, landing, coordinato) separate dalla scena e animate con comparsa a pixel all'apertura (sw-pixel.js veloce ~0,5s, assets/sw-obj-*.webp, sw-stage-bg.webp). Su mobile e con riduzione movimento restano statiche.
 - 22/12/2026 — servizio-web: animazione a pixel più veloce (0,45s per immagine, stacco 0,3s).
 - 22/12/2026 — servizio-web: sequenza scena — all'apertura compare il monitor e si aggiungono le 3 fasce (strati sw-l-*.webp su sw-stage-base.webp), allo scroll le 3 immagini compaiono a pixel in sequenza (sw-pixel.js). Funziona anche su mobile.
+- 22/12/2026 — servizio-web: eliminati i riquadri netti (bagliori di negozio/landing con bordi sfumati, strato finale unico sw-l-all.webp con bordi ammorbiditi).
