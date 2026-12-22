@@ -1,10 +1,10 @@
 /* Servizio web — "ANCHE ONLINE." su disegno ANCHE_ONLINE.pdf */
-.sw-hero{background:linear-gradient(100deg,#bce6ff 0%,#b4e4fb 45%,#b2ccff 100%);color:#111d2d;position:relative;overflow:hidden;min-height:clamp(306px,27.9vw,468px);display:flex;align-items:center;padding:clamp(20px,2.2vw,40px) 0}
+.sw-hero{background:linear-gradient(100deg,#bce6ff 0%,#b4e4fb 45%,#b2ccff 100%);color:#111d2d;position:relative;overflow:hidden;min-height:clamp(230px,20.9vw,351px);display:flex;align-items:center;padding:clamp(14px,1.3vw,24px) 0}
 .sw-hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:min(40%,770px);background:url(assets/sw-hero-blob.webp) right center/cover no-repeat;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
 .sw-hero .wrap{position:relative;z-index:1}
-.sw-kicker{font-size:.76rem;font-weight:800;letter-spacing:.12em;margin:0 0 clamp(16px,2.4vw,40px)}.sw-kicker span{color:#e62d39;margin-right:6px}
-.sw-hero h1{font-size:clamp(2.8rem,5.6vw,5.6rem);line-height:.92;margin:0 0 clamp(18px,2.2vw,36px);letter-spacing:-.04em;color:#111d2d}
-.sw-lead{border-left:2px solid #e62d39;padding-left:clamp(16px,2.2vw,40px);max-width:min(640px,60%);color:#e62d39;font-family:Averta,Arial,sans-serif;font-weight:900;font-size:clamp(.95rem,1.25vw,1.4rem);line-height:1.2;letter-spacing:-.015em;margin:0 0 clamp(16px,1.8vw,28px)}
+.sw-kicker{font-size:.76rem;font-weight:800;letter-spacing:.12em;margin:0 0 clamp(10px,1.2vw,20px)}.sw-kicker span{color:#e62d39;margin-right:6px}
+.sw-hero h1{font-size:clamp(2.4rem,4.6vw,4.6rem);line-height:.92;margin:0 0 clamp(10px,1.2vw,20px);letter-spacing:-.04em;color:#111d2d}
+.sw-lead{border-left:2px solid #e62d39;padding-left:clamp(16px,2.2vw,40px);max-width:min(640px,60%);color:#e62d39;font-family:Averta,Arial,sans-serif;font-weight:900;font-size:clamp(.95rem,1.25vw,1.4rem);line-height:1.2;letter-spacing:-.015em;margin:0 0 clamp(10px,1vw,16px)}
 .sw-more{display:inline-flex;align-items:center;gap:18px;font-size:.78rem;font-weight:800;letter-spacing:.08em;color:#111d2d;margin-left:clamp(18px,2.4vw,42px)}
 .sw-more span{font-size:2rem;font-weight:300;line-height:.7;transition:transform .25s}.sw-more:hover span{transform:rotate(90deg);color:#e62d39}
 .sw-stage{background:#111d2d;padding:clamp(10px,1.3vw,24px) 4% 0}

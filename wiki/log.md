@@ -888,3 +888,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — home, "Progetti in evidenza": titoli, didascalie, descrizioni e testi alternativi dei 4 box resi generici, senza nomi di clienti (script.js + index.html).
 - 22/12/2026 — azienda e clienti: aggiunto il tassello azzurro "Ti serve anche un sito web?" (sotto l'hero, come su progettazione/produzione/contatti) + web-tile.js; ora è su 5 pagine, non su servizio-web.
 - 22/12/2026 — azienda: il tassello "Ti serve anche un sito web?" spostato sotto l'immagine della sede (azienda.html + azienda.css, desktop e mobile; su mobile più spazio sopra "La nostra storia").
+- 22/12/2026 — servizio-web: fascia azzurra dell'hero ridotta di un altro 25% in altezza (402→301 px a 1440; titolo ~18% più piccolo, margini e padding ridotti).
