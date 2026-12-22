@@ -541,3 +541,7 @@ html,body{overflow-x:clip}
   input[type=checkbox]{width:24px;height:24px}
   .leaflet-control-attribution a{padding:10px 2px}
 }
+
+/* Home: "Progetti in evidenza" sale verso il processo (meno spazio vuoto sotto l'onda) */
+.portfolio{position:relative;z-index:2;margin-top:calc(-1*max(clamp(44px,6.5vw,110px),(40.1vw - 460px)*.6))}
+@media(max-width:1000px){.portfolio{margin-top:-44px}}
