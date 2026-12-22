@@ -7,6 +7,15 @@
   var bar = document.createElement('nav');
   bar.className = 'ac-side';
   bar.setAttribute('aria-label', 'Menu rapido');
+  /* Iconcina web azzurra in alto: porta alla pagina "Anche online" */
+  var web = document.createElement('a');
+  web.className = 'ac-web';
+  web.href = 'servizio-web.html';
+  web.setAttribute('aria-label', 'Anche online: siti web');
+  web.title = 'Anche online';
+  web.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 2.8 4.2 6 4.2 9.5S14.8 18.7 12 21.5C9.2 18.7 7.8 15.5 7.8 12S9.2 5.3 12 2.5z"/></svg>';
+  if (/servizio-web\.html$/.test(location.pathname)) web.classList.add('active');
+  bar.appendChild(web);
   nav.querySelectorAll('a').forEach(function (a) {
     var c = a.cloneNode(true);
     c.removeAttribute('id');
@@ -46,6 +55,7 @@
       s.setProperty('--ts', dark ? '0 1px 3px rgba(0,0,0,.45)' : 'none');
       s.setProperty('--fg', dark ? '#fff' : '#111d2d');
       s.setProperty('--ln', dark ? 'rgba(255,255,255,.22)' : 'rgba(17,29,45,.22)');
+      s.setProperty('--wc', dark ? '#4fd8ff' : '#0a8fcf');
       s.setProperty('--hv', dark ? 'rgba(255,255,255,.14)' : 'rgba(17,29,45,.1)');
     }
   }
