@@ -878,3 +878,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: linea netta (non sfumata) tra scena e fascia azzurra; eliminati i 3 pulsanti RICHIEDI UN PREVENTIVO/PARLIAMONE e la voce "Raccolta di contatti" (commenti).
 - 22/12/2026 — servizio-web: la fascia azzurra e tutto quello che c'è sotto salgono: ora la fascia parte poco sotto il testo "unico referente" (scena tagliata in basso, solo desktop).
 - 22/12/2026 — servizio-web: hero azzurra ridotta in altezza del 10% (446→401 px a 1440).
+- 22/12/2026 — servizio-web: immagine azzurra dell'hero ridotta (larghezza 48% → 40%).

@@ -1,6 +1,6 @@
 /* Servizio web — "ANCHE ONLINE." su disegno ANCHE_ONLINE.pdf */
 .sw-hero{background:linear-gradient(100deg,#bce6ff 0%,#b4e4fb 45%,#b2ccff 100%);color:#111d2d;position:relative;overflow:hidden;min-height:clamp(306px,27.9vw,468px);display:flex;align-items:center;padding:clamp(20px,2.2vw,40px) 0}
-.sw-hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:min(48%,920px);background:url(assets/sw-hero-blob.webp) right center/cover no-repeat;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.sw-hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:min(40%,770px);background:url(assets/sw-hero-blob.webp) right center/cover no-repeat;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
 .sw-hero .wrap{position:relative;z-index:1}
 .sw-kicker{font-size:.76rem;font-weight:800;letter-spacing:.12em;margin:0 0 clamp(16px,2.4vw,40px)}.sw-kicker span{color:#e62d39;margin-right:6px}
 .sw-hero h1{font-size:clamp(2.8rem,5.6vw,5.6rem);line-height:.92;margin:0 0 clamp(18px,2.2vw,36px);letter-spacing:-.04em;color:#111d2d}
