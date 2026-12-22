@@ -1,0 +1,45 @@
+/* Servizio web — "ANCHE ONLINE." su disegno ANCHE_ONLINE.pdf */
+.sw-hero{background:linear-gradient(100deg,#bce6ff 0%,#b4e4fb 45%,#b2ccff 100%);color:#111d2d;position:relative;overflow:hidden;min-height:clamp(420px,33vw,640px);display:flex;align-items:center;padding:clamp(40px,5vw,90px) 0}
+.sw-hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:min(48%,920px);background:url(assets/sw-hero-blob.webp) right center/cover no-repeat;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.sw-hero .wrap{position:relative;z-index:1}
+.sw-kicker{font-size:.76rem;font-weight:800;letter-spacing:.12em;margin:0 0 clamp(24px,5vw,90px)}.sw-kicker span{color:#e62d39;margin-right:6px}
+.sw-hero h1{font-size:clamp(3rem,7.4vw,7.2rem);line-height:.92;margin:0 0 clamp(26px,3.4vw,56px);letter-spacing:-.04em;color:#111d2d}
+.sw-lead{border-left:2px solid #e62d39;padding-left:clamp(16px,2.2vw,40px);max-width:min(640px,60%);color:#e62d39;font-family:Averta,Arial,sans-serif;font-weight:900;font-size:clamp(1.05rem,1.75vw,1.9rem);line-height:1.2;letter-spacing:-.015em;margin:0 0 clamp(22px,2.6vw,40px)}
+.sw-more{display:inline-flex;align-items:center;gap:18px;font-size:.78rem;font-weight:800;letter-spacing:.08em;color:#111d2d;margin-left:clamp(18px,2.4vw,42px)}
+.sw-more span{font-size:2rem;font-weight:300;line-height:.7;transition:transform .25s}.sw-more:hover span{transform:rotate(90deg);color:#e62d39}
+.sw-stage{background:#111d2d;padding:clamp(10px,1.3vw,24px) 4% 0}
+.sw-art{position:relative;container-type:inline-size;max-width:1800px;margin-inline:auto}
+.sw-art>img{display:block;width:100%;height:auto}
+.sw-card{position:absolute;color:#fff;margin:0}
+.sw-card h2{font-family:Averta,Arial,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:.95;font-size:3.1cqw;margin:0 0 1.6cqw;color:#fff}
+.sw-card p{margin:0}.sw-card .sw-sub{font-weight:800;font-size:.95cqw;line-height:1.2;margin-bottom:1.2cqw}
+.sw-card p:not(.sw-sub){font-size:.9cqw;line-height:1.35;max-width:11.6cqw}
+.sw-card--a{left:13.1%;top:7.7%}
+.sw-card--a .sw-sub,.sw-card--a p:not(.sw-sub){position:absolute;left:28.2cqw;top:3.6cqw;width:12cqw}
+.sw-card--a .sw-sub{top:3.2cqw}.sw-card--a p:not(.sw-sub){top:6.4cqw;max-width:none}
+.sw-card--a h2{white-space:nowrap}
+.sw-card--b{left:84.5%;top:19.5%;width:14.6%}
+.sw-card--b h2{margin-bottom:2.2cqw}
+.sw-card--c{left:16.1%;top:67.9%;width:22cqw}
+.sw-card--c h2{margin-bottom:1.6cqw}
+.sw-card--c .sw-sub{font-size:.95cqw}
+.sw-card--c p:not(.sw-sub){max-width:16cqw}
+.sw-details{background:linear-gradient(180deg,#2e1727 0,#b8dcfe 3vw,#bde6ff 100%);color:#111d2d;padding:clamp(48px,6vw,110px) 0 clamp(40px,5vw,80px)}
+.sw-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,56px)}
+.sw-cols>div{border-top:2px solid #e62d39;padding-top:20px}
+.sw-cols h3{font-family:Averta,Arial,sans-serif;font-size:clamp(1.3rem,1.9vw,2rem);letter-spacing:-.03em;margin:0 0 16px}
+.sw-cols ul{margin:0 0 26px;padding-left:1.1em;line-height:1.55;font-size:.95rem}
+.sw-final{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-top:clamp(48px,6vw,100px)}
+.sw-final h2{font-size:clamp(2rem,4vw,3.6rem);margin:0;line-height:1}
+@media(max-width:900px){
+ .sw-hero::after{width:80%;opacity:.3}.sw-lead{max-width:100%}
+ .sw-stage{padding:0}
+ .sw-art{container-type:normal;display:flex;flex-direction:column}
+ .sw-art>img{aspect-ratio:1800/1150;object-fit:cover;object-position:top}
+ .sw-card{position:static;width:auto!important;padding:22px 22px 4px;background:#111d2d}
+ .sw-card h2{font-size:1.9rem;margin-bottom:10px}
+ .sw-card .sw-sub{font-size:.95rem;margin-bottom:8px;position:static!important;width:auto!important}
+ .sw-card p:not(.sw-sub){font-size:.92rem;max-width:none!important;position:static!important;width:auto!important}
+ .sw-card--a .sw-sub,.sw-card--a p:not(.sw-sub){position:static}
+ .sw-cols{grid-template-columns:1fr}
+}
