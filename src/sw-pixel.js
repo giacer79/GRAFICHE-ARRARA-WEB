@@ -1,34 +1,45 @@
-/* Servizio web: le 3 immagini davanti allo schermo compaiono a pixel all'apertura */
+/* Servizio web — sequenza della scena:
+   1) all'apertura compare il monitor, poi si aggiungono le 3 fasce arancioni;
+   2) quando inizia lo scroll compaiono a pixel, una dopo l'altra, le 3 immagini. */
 (function(){
   var root=document.documentElement;if(!root.classList.contains('sw-px'))return;
-  var art=document.querySelector('.sw-art');if(!art||!('IntersectionObserver' in window))return;
-  var objs=[].slice.call(art.querySelectorAll('img.sw-obj'));
-  var STEPS=[48,24,12,6,3,1];            // dimensione dei "pixel" (1 = nitido)
-  var DELAY=[100,420,740], DUR=450;
-  function run(img,delay){
+  var scene=document.querySelector('.sw-scene');if(!scene)return;
+  var layers=[].slice.call(scene.querySelectorAll('img.sw-l'));
+  var objs=[].slice.call(scene.querySelectorAll('img.sw-obj'));
+  /* --- 1) strati: monitor, poi fasce sinistra, alto, destra --- */
+  var LD=[200,900,1300,1700];
+  function start(){layers.forEach(function(l,i){l.loading='eager';setTimeout(function(){l.classList.add('is-in')},LD[i]||0)})}
+  var bg=scene.querySelector('.sw-bg');bg.loading='eager';
+  (bg.complete&&bg.naturalWidth)?start():bg.addEventListener('load',start,{once:true});
+  /* --- 2) immagini a pixel allo scroll --- */
+  var STEPS=[48,24,12,6,3,1],DELAY=[0,320,640],DUR=450,fired=false;
+  function pix(img,delay){
+    objs.forEach(function(o){o.loading='eager'});
     var go=function(){
-      var w=img.naturalWidth,h=img.naturalHeight;if(!w){return}
+      var w=img.naturalWidth,h=img.naturalHeight;if(!w)return;
       var cv=document.createElement('canvas');cv.width=w;cv.height=h;cv.className=img.className;cv.setAttribute('role','img');cv.setAttribute('aria-label',img.alt);
       var ctx=cv.getContext('2d'),sm=document.createElement('canvas'),sx=sm.getContext('2d');
       cv.style.opacity=0;img.parentNode.insertBefore(cv,img);img.style.display='none';
       var t0=null;
-      function frame(t){
-        if(t0===null)t0=t;var p=Math.min(1,(t-t0)/DUR);
-        var i=Math.min(STEPS.length-1,Math.floor(p*STEPS.length)),b=STEPS[i];
+      (function frame(t){
+        if(t0===null)t0=t;var p=Math.min(1,(t-t0)/DUR),b=STEPS[Math.min(STEPS.length-1,Math.floor(p*STEPS.length))];
         ctx.clearRect(0,0,w,h);
         if(b<=1){ctx.imageSmoothingEnabled=true;ctx.drawImage(img,0,0)}
-        else{var sw=Math.max(1,Math.round(w/b)),sh=Math.max(1,Math.round(h/b));sm.width=sw;sm.height=sh;sx.clearRect(0,0,sw,sh);sx.drawImage(img,0,0,sw,sh);ctx.imageSmoothingEnabled=false;ctx.drawImage(sm,0,0,sw,sh,0,0,w,h)}
+        else{var sw=Math.max(1,Math.round(w/b)),sh=Math.max(1,Math.round(h/b));sm.width=sw;sm.height=sh;sx.drawImage(img,0,0,sw,sh);ctx.imageSmoothingEnabled=false;ctx.drawImage(sm,0,0,sw,sh,0,0,w,h)}
         cv.style.opacity=Math.min(1,p*3);
-        if(p<1)requestAnimationFrame(frame);else{cv.style.opacity=1;img.style.display='';img.style.visibility='visible';cv.remove()}
-      }
-      requestAnimationFrame(frame);
+        if(p<1)requestAnimationFrame(frame);else{img.style.display='';img.style.visibility='visible';cv.remove()}
+      })(performance.now());
     };
-    setTimeout(function(){img.complete?go():img.addEventListener('load',go,{once:true})},delay);
+    setTimeout(function(){img.complete&&img.naturalWidth?go():img.addEventListener('load',go,{once:true})},delay);
   }
-  var done=false;
-  new IntersectionObserver(function(es,io){
-    es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();objs.forEach(function(o,i){o.loading='eager';run(o,DELAY[i]||0)})}});
-  },{threshold:.08}).observe(art);
-  /* rete di sicurezza: se qualcosa non parte, le immagini compaiono comunque */
-  setTimeout(function(){objs.forEach(function(o){if(!done)o.style.visibility='visible'})},6000);
+  function fire(){
+    if(fired)return;fired=true;window.removeEventListener('scroll',onScroll);window.removeEventListener('wheel',fire);window.removeEventListener('touchmove',fire);
+    objs.forEach(function(o,i){pix(o,DELAY[i]||0)});
+  }
+  function onScroll(){if((window.pageYOffset||0)>6)fire()}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('wheel',fire,{passive:true});window.addEventListener('touchmove',fire,{passive:true});
+  onScroll();
+  /* rete di sicurezza: se nessuno scorre, le immagini compaiono comunque */
+  setTimeout(fire,20000);
 })();
