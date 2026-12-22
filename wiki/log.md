@@ -883,3 +883,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: bagliore azzurro che si muove a caso sullo schermo del monitor (sw-glow.js + .sw-glow in servizio-web.css), sotto le 3 immagini; fermo se prefers-reduced-motion.
 - 22/12/2026 — servizio-web: bagliore limitato alla sola zona nera dello schermo (maschera assets/sw-glow-mask.png: esclude cornice e nastri), colore azzurro più saturo.
 - 22/12/2026 — servizio-web: il bagliore azzurro compare per ultimo (dissolvenza 2 s dopo la comparsa dei testi; sw-pixel.js + .sw-px .sw-glow).
+- 22/12/2026 — progettazione-ambiti: nella sezione COMUNICAZIONE inserita l'immagine Comune di Magenta (assets/comunicazione-magenta.webp) al posto dei due segnaposto, stesso schema di MaleStreet.
