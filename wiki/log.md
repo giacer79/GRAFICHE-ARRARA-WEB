@@ -859,3 +859,4 @@ Ordine cronologico, più recente in fondo.
 - 21/12/2026 — Tassello servizio siti web: ora identico alla barra della home (gradiente magenta, titolo, cerchio con +, pulsazione e bagliore) senza globo; entra da destra a cavallo dell'hero (.web-tile / .web-tile-in, web-tile.js aggiunge is-live).
 - 21/12/2026 — Tassello servizio siti web: tolto da Clienti e Azienda; più corto (318px); entrata da destra con animazione (keyframes wt-in, parte 450ms dopo la comparsa).
 - 22/12/2026 — servizio-web.html rifatta sul disegno ANCHE_ONLINE.pdf: hero azzurra con onda, scena scura con negozio/landing/coordinato (assets/sw-stage.webp, sw-hero-blob.webp), didascalie riposizionate, dettagli e CTA sotto. Nuovo servizio-web.css.
+- 22/12/2026 — servizio-web: hero molto più sottile (titolo su una riga, altezza ~280px).
