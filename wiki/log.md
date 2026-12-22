@@ -880,3 +880,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: hero azzurra ridotta in altezza del 10% (446→401 px a 1440).
 - 22/12/2026 — servizio-web: immagine azzurra dell'hero ridotta (larghezza 48% → 40%).
 - 22/12/2026 — servizio-web (mobile ≤900px): punti elenco spostati sotto ogni categoria nella parte blu scura; la fascia azzurra resta solo con "Ti serve anche un sito?"; aggiunto overflow-x:clip per evitare scroll orizzontale.
+- 22/12/2026 — servizio-web: bagliore azzurro che si muove a caso sullo schermo del monitor (sw-glow.js + .sw-glow in servizio-web.css), sotto le 3 immagini; fermo se prefers-reduced-motion.
