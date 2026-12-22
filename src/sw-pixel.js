@@ -1,11 +1,11 @@
 /* Servizio web — sequenza della scena:
-   monitor e fasce fissi; dopo 1,5 s le 3 immagini compaiono a pixel una dopo l'altra,
+   monitor e fasce fissi; dopo 1 s le 3 immagini compaiono a pixel una dopo l'altra,
    poi compaiono titoletti e testi. */
 (function(){
   var root=document.documentElement;if(!root.classList.contains('sw-px'))return;
   var scene=document.querySelector('.sw-scene');if(!scene)return;
   var objs=[].slice.call(scene.querySelectorAll('img.sw-obj'));
-  /* --- 2) immagini a pixel dopo 1,5 s --- */
+  /* --- 2) immagini a pixel dopo 1 s --- */
   var STEPS=[48,24,12,6,3,1],DELAY=[0,320,640],DUR=450,fired=false;
   function pix(img,delay){
     objs.forEach(function(o){o.loading='eager'});
@@ -35,8 +35,8 @@
     objs.forEach(function(o,i){pix(o,DELAY[i]||0)});
     setTimeout(showCards,DELAY[DELAY.length-1]+DUR+150);
   }
-  /* parte da sola dopo 1,5 secondi */
-  setTimeout(fire,1500);
+  /* parte da sola dopo 1 secondo */
+  setTimeout(fire,1000);
   /* rete di sicurezza: titoli e testi non restano mai nascosti */
   setTimeout(showCards,9000);
 })();

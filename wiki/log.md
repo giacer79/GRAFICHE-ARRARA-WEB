@@ -868,3 +868,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — servizio-web: monitor e fasce fissi, senza animazione (unico sfondo sw-l-all.webp); resta solo la comparsa a pixel delle 3 immagini allo scroll. Rimossi gli strati sw-l-mon/left/top/ring e sw-stage-base.
 - 22/12/2026 — servizio-web: monitor e fasce ora dal nuovo ANCHE_ONLINE_1.pdf (sfondo pulito senza oggetti, sw-l-all.webp).
 - 22/12/2026 — servizio-web: le 3 grafiche partono da sole dopo 1,5 s (pixel), poi compaiono titoletti e testi.
+- 22/12/2026 — servizio-web: avvio animazione dopo 1 s (era 1,5 s).
