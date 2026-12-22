@@ -29,6 +29,8 @@
   <link rel="stylesheet" href="servizio-web.css">
   <script src="sidenav.js" defer></script>
   <script src="chat.js" defer></script>
+  <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("sw-px")}catch(e){}</script>
+  <script src="sw-pixel.js" defer></script>
 </head>
 <body class="ambiti-page">
   <a class="skip" href="#main">Vai al contenuto</a>
@@ -57,7 +59,10 @@
     </section>
     <section class="sw-stage" aria-label="I nostri siti web">
       <div class="sw-art">
-        <img src="assets/sw-stage.webp" width="1800" height="1730" alt="Un negozio, una pagina di atterraggio con aereo e un sito coordinato con brochure e biglietti, davanti a un grande schermo" loading="lazy">
+        <img class="sw-bg" src="assets/sw-stage-bg.webp" width="1800" height="1730" alt="" loading="lazy">
+        <img class="sw-obj sw-obj--shop" src="assets/sw-obj-shop.webp" width="683" height="334" alt="Un negozio con vetrina digitale" loading="lazy">
+        <img class="sw-obj sw-obj--landing" src="assets/sw-obj-landing.webp" width="859" height="483" alt="Una landing page con aereo" loading="lazy">
+        <img class="sw-obj sw-obj--coord" src="assets/sw-obj-coord.webp" width="920" height="518" alt="Sito coordinato con brochure e biglietti da visita" loading="lazy">
         <article class="sw-card sw-card--a" id="sito-vetrina"><h2>Sito vetrina</h2><p class="sw-sub">La tua attività, presentata bene</p><p>Poche pagine chiare per raccontare chi sei, cosa fai e come contattarti: pensate per smartphone, veloci e facili da aggiornare.</p></article>
         <article class="sw-card sw-card--b" id="landing-page"><h2>Landing Page</h2><p class="sw-sub">Una pagina, un obiettivo</p><p>Per un prodotto, un evento o una promozione: una pagina singola e diretta che accompagna chi la visita verso un contatto.</p></article>
         <article class="sw-card sw-card--c" id="coordinato"><h2>Coordinato con la tua immagine</h2><p class="sw-sub">Stessa identità, su carta e su schermo</p><p>Colori, caratteri e tono di voce restano gli stessi dai biglietti da visita al sito: un&rsquo;immagine riconoscibile ovunque, seguita da un unico referente.</p></article>
