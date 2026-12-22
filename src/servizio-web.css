@@ -51,3 +51,6 @@
 .sw-px .sw-scene>img.sw-obj{visibility:hidden}
 .sw-px .sw-scene>canvas.sw-obj{visibility:visible}
 
+
+.sw-px .sw-card{opacity:0;transform:translateY(14px)}
+.sw-px .sw-card.is-in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}

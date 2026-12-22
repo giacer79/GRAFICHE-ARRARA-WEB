@@ -1,11 +1,11 @@
 /* Servizio web — sequenza della scena:
-   1) all'apertura compare il monitor, poi si aggiungono le 3 fasce arancioni;
-   2) quando inizia lo scroll compaiono a pixel, una dopo l'altra, le 3 immagini. */
+   monitor e fasce fissi; dopo 1,5 s le 3 immagini compaiono a pixel una dopo l'altra,
+   poi compaiono titoletti e testi. */
 (function(){
   var root=document.documentElement;if(!root.classList.contains('sw-px'))return;
   var scene=document.querySelector('.sw-scene');if(!scene)return;
   var objs=[].slice.call(scene.querySelectorAll('img.sw-obj'));
-  /* --- 2) immagini a pixel allo scroll --- */
+  /* --- 2) immagini a pixel dopo 1,5 s --- */
   var STEPS=[48,24,12,6,3,1],DELAY=[0,320,640],DUR=450,fired=false;
   function pix(img,delay){
     objs.forEach(function(o){o.loading='eager'});
@@ -28,14 +28,15 @@
     };
     setTimeout(function(){img.complete&&img.naturalWidth?go():img.addEventListener('load',go,{once:true})},delay);
   }
+  var cards=[].slice.call(document.querySelectorAll('.sw-card'));
+  function showCards(){cards.forEach(function(c,i){setTimeout(function(){c.classList.add('is-in')},i*180)})}
   function fire(){
-    if(fired)return;fired=true;window.removeEventListener('scroll',onScroll);window.removeEventListener('wheel',fire);window.removeEventListener('touchmove',fire);
+    if(fired)return;fired=true;
     objs.forEach(function(o,i){pix(o,DELAY[i]||0)});
+    setTimeout(showCards,DELAY[DELAY.length-1]+DUR+150);
   }
-  function onScroll(){if((window.pageYOffset||0)>6)fire()}
-  window.addEventListener('scroll',onScroll,{passive:true});
-  window.addEventListener('wheel',fire,{passive:true});window.addEventListener('touchmove',fire,{passive:true});
-  onScroll();
-  /* rete di sicurezza: se nessuno scorre, le immagini compaiono comunque */
-  setTimeout(fire,20000);
+  /* parte da sola dopo 1,5 secondi */
+  setTimeout(fire,1500);
+  /* rete di sicurezza: titoli e testi non restano mai nascosti */
+  setTimeout(showCards,9000);
 })();
