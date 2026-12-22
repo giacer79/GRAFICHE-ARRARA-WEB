@@ -886,3 +886,4 @@ Ordine cronologico, più recente in fondo.
 - 22/12/2026 — progettazione-ambiti: nella sezione COMUNICAZIONE inserita l'immagine Comune di Magenta (assets/comunicazione-magenta.webp) al posto dei due segnaposto, stesso schema di MaleStreet.
 - 22/12/2026 — home, "Progetti in evidenza": la card COMUNICAZIONE ora mostra l'immagine Comune di Magenta (assets/comunicazione-magenta.webp) al posto della brochure di Boffalora (card, didascalia e finestra di dettaglio in script.js). Annullato l'inserimento in progettazione-ambiti (tornati i segnaposto).
 - 22/12/2026 — home, "Progetti in evidenza": titoli, didascalie, descrizioni e testi alternativi dei 4 box resi generici, senza nomi di clienti (script.js + index.html).
+- 22/12/2026 — azienda e clienti: aggiunto il tassello azzurro "Ti serve anche un sito web?" (sotto l'hero, come su progettazione/produzione/contatti) + web-tile.js; ora è su 5 pagine, non su servizio-web.
