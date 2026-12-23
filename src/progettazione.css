@@ -277,3 +277,7 @@ html{overflow-x:clip}
 .design-card--ai .design-card-plus{display:none}
 .design-card--ai::after{width:46%;background:url(assets/ai-visual.webp) 78% 46%/auto 160% no-repeat}
 .design-card--ai::after{width:52%;background:url(assets/ai-visual.webp) 60% 52%/cover no-repeat}
+/* 05: scheda fissa, non cliccabile */
+.design-card--ai{cursor:default}
+.design-card--ai:hover{background:linear-gradient(90deg,#bbdcfc 0,#bcd8fc 55%,#bcd6fc 100%);filter:drop-shadow(0 13px 18px rgba(15,26,38,.22));transform:none}
+.design-card--ai:hover h3,.design-card--ai:hover .design-card-no{transform:none}
