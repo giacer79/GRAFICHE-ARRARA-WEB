@@ -120,3 +120,10 @@ html{overflow-x:clip}
 .cl-sec h3{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:clamp(.88rem,1.2vw,1.2rem);letter-spacing:.11em;text-transform:uppercase;color:#111d2d;line-height:1.25}
 .cl-sec p{margin:.55em 0 0;font-size:.82rem;line-height:1.4;color:#6b7280}
 @media(max-width:760px){.cl-sectors-list{grid-template-columns:1fr}}
+
+/* Smartphone in verticale: della corona si vede solo un arco in basso a destra, senza passare dietro ai testi */
+@media(max-width:700px) and (orientation:portrait){
+  .cl-hero .cl-ring{left:30vw;width:150vw;bottom:-100px}
+  .cl-hero .cl-ring-word{display:none}
+}
+@media(min-width:560px) and (max-width:700px) and (orientation:portrait){.cl-hero .cl-ring{bottom:-190px}}
