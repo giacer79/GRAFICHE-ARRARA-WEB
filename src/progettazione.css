@@ -262,3 +262,18 @@ html{overflow-x:clip}
   .design-hero .design-words{display:none}
 }
 @media(min-width:560px) and (max-width:700px) and (orientation:portrait){.design-hero .design-ribbon{bottom:-260px}}
+
+/* 05 — Visualizzazione e render: colore a sinistra, immagine AI (ritagliata) a destra */
+.design-card--ai{grid-column:1/-1;min-height:clamp(170px,12.5vw,210px);background:linear-gradient(90deg,#bbdcfc 0,#bcd8fc 55%,#bcd6fc 100%);color:#111d2d;overflow:hidden}
+.design-card--ai:hover{background:linear-gradient(90deg,#c4e0fd 0,#c3dcfc 55%,#c1d9fc 100%)}
+.design-card--ai::after{content:"";position:absolute;top:0;right:0;bottom:0;width:52%;background:url(assets/ai-visual.webp) 62% 50%/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%);pointer-events:none}
+.design-card--ai>:not(.design-card-plus){position:relative;z-index:1}
+.design-card--ai .design-card-plus{z-index:1;color:#111d2d}
+.design-card--ai .design-card-no,.design-card--ai h3::after{color:#0a6fd6}
+.design-card--ai h3{color:#111d2d}
+.design-card--ai h3::after{content:"NOVITÀ";margin-left:14px;font-size:.6rem;letter-spacing:.14em;padding:4px 8px;border:1px solid #0a6fd6;vertical-align:middle}
+.design-card--ai p{color:#1d2c44;max-width:min(560px,48%)}
+@media(max-width:900px){.design-card--ai{min-height:0;padding-bottom:150px}.design-card--ai::after{top:auto;width:100%;height:150px;background-position:center 55%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 35%);mask-image:linear-gradient(180deg,transparent 0,#000 35%)}.design-card--ai p{max-width:none}.design-card--ai .design-card-plus{display:none}}
+.design-card--ai .design-card-plus{display:none}
+.design-card--ai::after{width:46%;background:url(assets/ai-visual.webp) 78% 46%/auto 160% no-repeat}
+.design-card--ai::after{width:52%;background:url(assets/ai-visual.webp) 60% 52%/cover no-repeat}
