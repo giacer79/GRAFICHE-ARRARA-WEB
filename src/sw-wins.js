@@ -48,13 +48,17 @@
       var el = card.querySelector(sel);
       if (el) { var c = document.createElement(sel === 'h2' ? 'h3' : 'p'); c.className = sel === 'h2' ? 'sw-cap-t' : (sel === '.sw-sub' ? 'sw-cap-s' : 'sw-cap-p'); c.innerHTML = el.innerHTML; cap.appendChild(c); }
     });
-    art.appendChild(cap); o.cap = cap;
+    o.wins.appendChild(cap); o.cap = cap;
   });
+  /* velo scuro a tutto schermo: anche le fasce azzurre diventano scure come lo sfondo */
+  var dim = null;
+  if (art && objs.length) { dim = document.createElement('div'); dim.className = 'sw-dim'; dim.setAttribute('aria-hidden', 'true'); document.body.appendChild(dim); }
   var current = null, leaveT = 0, ticking = false, lx = 0, ly = 0;
   function set(o) {
     if (o === current) return;
     current = o;
     if (art) art.classList.toggle('has-win', !!o);
+    if (dim) dim.classList.toggle('is-on', !!o);
     objs.forEach(function (p) { p.wins.classList.toggle('is-in', p === o); if (p.cap) p.cap.classList.toggle('is-in', p === o); });
   }
   function update() {
