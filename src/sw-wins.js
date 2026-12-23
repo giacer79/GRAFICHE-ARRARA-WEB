@@ -42,6 +42,7 @@
   function set(o) {
     if (o === current) return;
     current = o;
+    if (art) art.classList.toggle('has-win', !!o);
     objs.forEach(function (p) { p.wins.classList.toggle('is-in', p === o); });
   }
   function update() {

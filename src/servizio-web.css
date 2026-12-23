@@ -128,3 +128,14 @@
  .sw-wins.is-in .sw-box{animation-name:swFloat}
 }
 @media(max-width:900px){.sw-wins{background:#111d2d}}
+
+/* Desktop, rollover: monitor e immagini scuriti e sfocati; la coppia di pagine web appare grande, al centro dello schermo */
+@media(min-width:901px){
+ .sw-scene{transition:filter .6s ease}
+ .sw-art.has-win .sw-scene{filter:blur(6px) brightness(.38) saturate(.8)}
+ .sw-wins{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:clamp(18px,2.6vw,44px);padding:0 4vw}
+ .sw-wins .sw-win{position:relative!important;left:auto!important;top:auto!important;flex:none;--dx:0px!important;--dy:34px!important;
+  width:min(41vw,720px)!important;font-size:min(1.95vw,34px)!important}
+ .sw-wins .sw-win--phone{width:min(14.5vw,250px)!important;font-size:min(1.7vw,30px)!important}
+ .sw-wins .sw-box{box-shadow:0 2em 5em rgba(0,0,0,.65),0 0 3em rgba(0,239,255,.2)}
+}
