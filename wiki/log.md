@@ -899,3 +899,4 @@ Ordine cronologico, più recente in fondo.
 - 2026-12-22: Barra laterale: aggiunta in alto l'iconcina globo azzurra che porta a "Anche online" (sidenav.js/css, su tutte le pagine; evidenziata quando sei su servizio-web).
 - 2026-12-22: Anche online: animazione delle 3 immagini più fluida (pixelatura continua invece di 6 scatti, 1,15 s, tela max 900 px, ease-out; card e finestre con transizioni più lunghe e morbide).
 - 2026-12-23: Anche online, rollover: monitor e immagini scuriti e sfocati; la coppia di pagine web appare più grande e centrata nello schermo (position fixed). Sw-wins.js aggiunge .has-win a .sw-art.
+- 2026-12-23: Anche online, rollover: i testi delle card spariscono e titolo + spiegazione della sezione compaiono in primo piano sotto la coppia di pagine web (.sw-cap).

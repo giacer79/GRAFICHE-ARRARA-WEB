@@ -139,3 +139,15 @@
  .sw-wins .sw-win--phone{width:min(14.5vw,250px)!important;font-size:min(1.7vw,30px)!important}
  .sw-wins .sw-box{box-shadow:0 2em 5em rgba(0,0,0,.65),0 0 3em rgba(0,239,255,.2)}
 }
+
+/* Rollover: i testi della scena spariscono, titolo e spiegazione della sezione tornano in primo piano sotto le pagine */
+.sw-cap{display:none}
+@media(min-width:901px){
+ .sw-art.has-win .sw-card{opacity:0!important;transition:opacity .35s ease!important}
+ .sw-wins{padding-bottom:17vh}
+ .sw-cap{display:block;position:fixed;left:0;right:0;bottom:5vh;z-index:41;margin:0 auto;width:min(680px,84vw);text-align:center;color:#fff;pointer-events:none;opacity:0;transform:translateY(16px);transition:opacity .4s ease,transform .6s cubic-bezier(.16,.84,.3,1);text-shadow:0 2px 14px rgba(0,0,0,.75)}
+ .sw-cap.is-in{opacity:1;transform:none;transition-delay:.25s}
+ .sw-cap-t{font:900 clamp(26px,2.9vw,48px)/1.05 Averta,Arial,sans-serif;letter-spacing:-.03em;margin:0 0 .35em}
+ .sw-cap-s{font:800 clamp(14px,1.15vw,19px)/1.3 Arial,Helvetica,sans-serif;margin:0 0 .5em;color:#7fe9ff}
+ .sw-cap-p{font:400 clamp(14px,1.1vw,18px)/1.5 Arial,Helvetica,sans-serif;margin:0;opacity:.92}
+}

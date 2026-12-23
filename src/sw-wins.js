@@ -38,12 +38,24 @@
     var iy = Math.min(d.h - 1, Math.floor((my - r.top) / r.height * d.h));
     return d.px[(iy * d.w + ix) * 4 + 3] > 40;
   }
+  /* didascalia in primo piano: titolo e spiegazione della sezione sotto la coppia di pagine */
+  objs.forEach(function (o) {
+    var card = document.getElementById(o.wins.getAttribute('data-for'));
+    if (!card || !art) return;
+    var cap = document.createElement('div');
+    cap.className = 'sw-cap'; cap.setAttribute('aria-hidden', 'true');
+    ['h2', '.sw-sub', 'p:not(.sw-sub)'].forEach(function (sel) {
+      var el = card.querySelector(sel);
+      if (el) { var c = document.createElement(sel === 'h2' ? 'h3' : 'p'); c.className = sel === 'h2' ? 'sw-cap-t' : (sel === '.sw-sub' ? 'sw-cap-s' : 'sw-cap-p'); c.innerHTML = el.innerHTML; cap.appendChild(c); }
+    });
+    art.appendChild(cap); o.cap = cap;
+  });
   var current = null, leaveT = 0, ticking = false, lx = 0, ly = 0;
   function set(o) {
     if (o === current) return;
     current = o;
     if (art) art.classList.toggle('has-win', !!o);
-    objs.forEach(function (p) { p.wins.classList.toggle('is-in', p === o); });
+    objs.forEach(function (p) { p.wins.classList.toggle('is-in', p === o); if (p.cap) p.cap.classList.toggle('is-in', p === o); });
   }
   function update() {
     ticking = false;
