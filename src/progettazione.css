@@ -255,3 +255,9 @@ html{overflow-x:clip}
 .design-card--img .design-card-plus{position:absolute}
 .design-card--img:hover::before,.design-card--img:focus-visible::before{opacity:.8}
 .design-card--img:hover,.design-card--img:focus-visible{background:#4a5462 var(--card-img) center/cover no-repeat}
+
+/* Smartphone in verticale: della corona si vede solo un arco in basso a destra, senza passare dietro ai testi */
+@media(max-width:700px) and (orientation:portrait){
+  .design-hero .design-ribbon{width:150vw;left:30vw;bottom:-100px}
+  .design-hero .design-words{display:none}
+}
