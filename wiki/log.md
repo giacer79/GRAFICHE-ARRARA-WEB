@@ -907,3 +907,4 @@ Ordine cronologico, più recente in fondo.
 - 2026-12-23: Clienti: iconcine fini e minimal (linea 0,9) per i 13 settori nella lista "I settori che serviamo" (SVG in linea, clienti.html/css); sul passaggio il tratto diventa rosso.
 - 2026-12-23 — Progettazione: nuova voce 05 «Visualizzazione e render» (azzurro a sinistra, immagine AI ritagliata a destra, card bassa, etichetta NOVITÀ); Azienda: fascia «Strumenti di oggi» in «Come lavoriamo» (IA come capacità, controllata da persone).
 - 2026-12-23 — Progettazione 05: scheda fissa, non cliccabile (div senza link né hover).
+- 2026-12-23 — Progettazione 05: palette grigio-verde (verdino a sinistra, appena grigio all'estremità; immagine AI ricolorata verde salvia, puntini).

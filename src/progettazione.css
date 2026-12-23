@@ -281,3 +281,9 @@ html{overflow-x:clip}
 .design-card--ai{cursor:default}
 .design-card--ai:hover{background:linear-gradient(90deg,#bbdcfc 0,#bcd8fc 55%,#bcd6fc 100%);filter:drop-shadow(0 13px 18px rgba(15,26,38,.22));transform:none}
 .design-card--ai:hover h3,.design-card--ai:hover .design-card-no{transform:none}
+/* prova palette grigio-verde */
+.design-card--ai,.design-card--ai:hover{background:radial-gradient(ellipse 60% 120% at 85% 0%,#cfdcb4 0,rgba(207,220,180,0) 70%),linear-gradient(90deg,#c9cbcb 0,#c9cbcb 100%);background-image:radial-gradient(circle,rgba(17,29,45,.28) 1px,transparent 1.5px),radial-gradient(ellipse 60% 120% at 85% 0%,#cfdcb4 0,rgba(207,220,180,0) 70%),linear-gradient(90deg,#c9cbcb,#c9cbcb);background-size:26px 26px,auto,auto}
+.design-card--ai .design-card-no,.design-card--ai h3::after{color:#ed2d46}
+.design-card--ai h3::after{border-color:#ed2d46}
+.design-card--ai p{color:#3a4252}
+.design-card--ai,.design-card--ai:hover{background-image:radial-gradient(circle,rgba(17,29,45,.22) 1px,transparent 1.5px),linear-gradient(90deg,#cdd1ca 0,#d0dbbb 32%,#d2ddbd 100%);background-size:26px 26px,auto}
