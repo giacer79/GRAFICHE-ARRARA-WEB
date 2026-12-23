@@ -287,3 +287,4 @@ html{overflow-x:clip}
 .design-card--ai h3::after{border-color:#ed2d46}
 .design-card--ai p{color:#3a4252}
 .design-card--ai,.design-card--ai:hover{background-image:radial-gradient(circle,rgba(17,29,45,.22) 1px,transparent 1.5px),linear-gradient(90deg,#cdd1ca 0,#d0dbbb 32%,#d2ddbd 100%);background-size:26px 26px,auto}
+@media(max-width:900px){.design-card--ai::after{width:100%;height:150px;background:url(assets/ai-visual.webp) center 55%/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 35%);mask-image:linear-gradient(180deg,transparent 0,#000 35%)}}
