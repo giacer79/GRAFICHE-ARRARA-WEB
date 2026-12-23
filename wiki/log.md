@@ -901,3 +901,4 @@ Ordine cronologico, più recente in fondo.
 - 2026-12-23: Anche online, rollover: monitor e immagini scuriti e sfocati; la coppia di pagine web appare più grande e centrata nello schermo (position fixed). Sw-wins.js aggiunge .has-win a .sw-art.
 - 2026-12-23: Anche online, rollover: i testi delle card spariscono e titolo + spiegazione della sezione compaiono in primo piano sotto la coppia di pagine web (.sw-cap).
 - 2026-12-23: Anche online, rollover: velo scuro a tutta pagina (anche le fasce azzurre diventano scure) e didascalia più vicina alle pagine web, centrata (.sw-dim, .sw-cap dentro .sw-wins).
+- 2026-12-23: Progettazione: nuova fascia ad anello (progettazione-fascia-anello.webp) presa dal file aggiornato da Gianluca sul Mac (quadrato 1254x1254), adattata alla tela 1659x948 con lo stesso ingombro del vecchio anello per non cambiare il layout.
