@@ -127,3 +127,11 @@ html{overflow-x:clip}
   .cl-hero .cl-ring-word{display:none}
 }
 @media(min-width:560px) and (max-width:700px) and (orientation:portrait){.cl-hero .cl-ring{bottom:-190px}}
+
+/* Iconcine dei settori: linea sottile, minimal */
+.cl-sec{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:clamp(14px,1.5vw,26px);align-items:start}
+.cl-sec h3,.cl-sec p{grid-column:2}
+.cl-ico{grid-column:1;grid-row:1/3;width:clamp(26px,2.2vw,34px);height:auto;aspect-ratio:1;fill:none;stroke:#111d2d;stroke-width:.9;stroke-linecap:round;stroke-linejoin:round;margin-top:-.15em;transition:stroke .3s ease,transform .4s cubic-bezier(.2,.8,.2,1)}
+.cl-ico circle[r=".6"]{fill:#111d2d;stroke:none}
+.cl-sec:hover .cl-ico{stroke:#ed2d46;transform:translateY(-2px)}
+.cl-sec:hover .cl-ico circle[r=".6"]{fill:#ed2d46}

@@ -904,3 +904,4 @@ Ordine cronologico, più recente in fondo.
 - 2026-12-23: Progettazione: nuova fascia ad anello (progettazione-fascia-anello.webp) presa dal file aggiornato da Gianluca sul Mac (quadrato 1254x1254), adattata alla tela 1659x948 con lo stesso ingombro del vecchio anello per non cambiare il layout.
 - 2026-12-23: Progettazione, smartphone in verticale: della corona si vede solo un arco in basso a destra (non passa più dietro a titolo e testo); parola BRAND/EDITORIALE nascosta in quella vista (progettazione.css).
 - 2026-12-23: Clienti, smartphone in verticale: stesso trattamento di Progettazione, della corona si vede solo un arco in basso a destra (clienti.css); ritoccato Progettazione tra 560 e 700 px perché l'arco non sfiori il testo.
+- 2026-12-23: Clienti: iconcine fini e minimal (linea 0,9) per i 13 settori nella lista "I settori che serviamo" (SVG in linea, clienti.html/css); sul passaggio il tratto diventa rosso.
